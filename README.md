@@ -10,15 +10,7 @@ estimates with working-weight recommendations. It is built in the stack the
 contract requires: an Expo app, a FastAPI backend and a PostgreSQL database.
 
 **Status:** all seven phases are built, with two additions since (a pounds /
-kilograms switch, and programs you follow day by day). The plan is in
-[`docs/ROADMAP.md`](docs/ROADMAP.md); what was done in each phase, and why, is
-in [`docs/progress/LOG.md`](docs/progress/LOG.md).
-
-| To | Read |
-|---|---|
-| Show the app in ten minutes | [`docs/DEMO.md`](docs/DEMO.md) |
-| See what is tested and how | [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) |
-| See the requirements | [`docs/spec/contract.md`](docs/spec/contract.md), [`docs/spec/specification.md`](docs/spec/specification.md) |
+kilograms switch, and programs you follow day by day).
 
 ## What it does
 
@@ -76,12 +68,6 @@ One example, opening an exercise's screen:
 ```
 /
 ├── README.md, Makefile
-├── docs/
-│   ├── ROADMAP.md            phases and plan
-│   ├── DEMO.md               the demo, step by step
-│   ├── TEST_PLAN.md          what is tested, and where
-│   ├── spec/                 contract.md, specification.md (requirements)
-│   └── progress/LOG.md       what was done in each phase, and why
 ├── backend/
 │   ├── pyproject.toml        Python version and libraries (uv.lock: exact versions)
 │   ├── .env.example          settings template (copy to .env)
@@ -105,7 +91,7 @@ One example, opening an exercise's screen:
 │   │   ├── demo.py           demo accounts with training history
 │   │   └── seed.py           loads data/exercises.json into the database
 │   ├── scripts/              database setup and reset
-│   └── tests/                pytest tests (see docs/TEST_PLAN.md)
+│   └── tests/                pytest tests
 └── mobile/
     ├── package.json          app libraries (package-lock.json: exact versions)
     ├── app.config.ts         app name, icon, splash screen, plugins
@@ -244,15 +230,6 @@ it only moves the program's `next_day` on by one.
   5.0% for Epley on the last workout). The table and its limits are at the top
   of `backend/app/evaluation.py`.
 
-## Testing
-
-`make test` runs 176 backend tests against a separate test database, then
-type-checks the phone app. They cover calculations, every endpoint with valid
-and invalid requests, what is stored in the database, authorization with a
-second user for every kind of data, two complete workflows, and the strength
-models. [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) lists them by category, with
-what is checked by hand and what is not tested.
-
 ## Development setup and a real deployment
 
 The project runs on one laptop. This is what is used now and what would have
@@ -273,20 +250,3 @@ to change before strangers could use it.
 
 What would stay the same: the client-server split, the table design, password
 and token hashing, the authorization rule in every query, and the tests.
-
-## Not included
-
-Left out on purpose (the contract's "out of scope" and optional lists): Sign
-in with Apple, password reset, email confirmation, charts, personal-record
-detection, RPE/RIR, Kalman filtering, notifications, custom exercises. The app
-was only run on iOS.
-
-Profile editing is left out too, except for the pounds / kilograms switch: an
-email, username or password cannot be changed in the app.
-
-## Version control and AI assistance
-
-Private repository, as the course requires. The code was written with Claude
-Code under Kevin's direction, one phase at a time; each phase's entry in
-`docs/progress/LOG.md` says what was built and how it was checked. Commits
-containing AI-assisted work carry an `Assisted-by: Claude` trailer.
