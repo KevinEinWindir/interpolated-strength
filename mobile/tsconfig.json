@@ -1,0 +1,14 @@
+// TypeScript settings for the app. (tsconfig.json is allowed to have comments.)
+{
+  // Expo's recommended base settings for React Native.
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    // Strict checking: e.g. a value that might be null must be checked before use.
+    "strict": true,
+    // Lets code import "@/api" instead of "../../src/api".
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"]
+}

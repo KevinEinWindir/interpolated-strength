@@ -1,0 +1,31 @@
+# pyproject.toml — the backend's Python project file, managed by uv.
+#
+# It lists which Python version and which libraries the backend needs.
+#   uv sync    installs exactly those (the exact versions are recorded in uv.lock)
+#   uv run X   runs command X inside that environment (backend/.venv)
+
+[project]
+name = "strength-backend"
+version = "0.1.0"
+description = "FastAPI backend for the Strength Training and Workout Management Application."
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.143.1",       # web framework: turns Python functions into HTTP endpoints
+    "uvicorn>=0.54.0",        # web server that runs the FastAPI app
+    "psycopg[binary]>=3.3.6", # PostgreSQL driver: sends our SQL to the database
+    "argon2-cffi>=25.1.0",    # password hashing (Argon2id), so passwords are never stored
+    "python-dotenv>=1.2.4",   # loads settings from backend/.env into environment variables
+]
+
+# Libraries needed only for testing, not for running the API.
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",  # test runner
+    "httpx2>=2.13.1", # HTTP client used by FastAPI's TestClient
+]
+
+[tool.pytest.ini_options]
+# Tests live in tests/, and backend/ is put on the import path so tests can
+# `import app` (the same way `uvicorn app.main:app` finds it).
+testpaths = ["tests"]
+pythonpath = ["."]

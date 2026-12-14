@@ -1,0 +1,39 @@
+# .gitignore — files Git must never track.
+
+# --- Secrets -----------------------------------------------------------------
+# Real settings live in .env files and may contain passwords. The template,
+# .env.example, is committed, so it is re-included with "!".
+.env
+.env.*
+!.env.example
+
+# --- Python -------------------------------------------------------------------
+# Compiled bytecode caches, regenerated on every run.
+__pycache__/
+*.py[cod]
+# The virtual environment: rebuilt from uv.lock with `make install`.
+.venv/
+# pytest's cache of the last run.
+.pytest_cache/
+
+# --- Phone app (mobile/) --------------------------------------------------------
+# Downloaded libraries: rebuilt from package-lock.json with `npm install`.
+node_modules/
+# Expo's local cache and generated files.
+.expo/
+expo-env.d.ts
+# Output of `expo export` and native projects Expo can generate.
+dist/
+mobile/ios/
+mobile/android/
+
+# --- Database dumps --------------------------------------------------------------
+# A dump of a database can contain account data; keep it out of history.
+*.dump
+*.sql.gz
+
+# --- Operating system and editor files ---------------------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp

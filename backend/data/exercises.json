@@ -1,0 +1,6277 @@
+{
+  "exercises": [
+    {
+      "slug": "back-extension",
+      "name": "45-Degree Back Extension",
+      "aliases": [
+        "hyperextension",
+        "45-degree hyper",
+        "roman chair back extension"
+      ],
+      "primaryMuscles": [
+        "lower_back",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Set the pad just below the hip crease so the hips can flex freely. Lower until you feel a full hamstring and low-back stretch, then extend to a straight line with the body.",
+      "cues": [
+        "Stop at straight, do not arch past it",
+        "Round the upper back slightly to bias glutes",
+        "Hug a plate to the chest to add load"
+      ],
+      "substitutions": [
+        "reverse-hyperextension",
+        "barbell-good-morning",
+        "glute-ham-raise",
+        "cable-pull-through"
+      ]
+    },
+    {
+      "slug": "ab-wheel-rollout",
+      "name": "Ab-Wheel Rollout",
+      "aliases": [
+        "ab rollout",
+        "wheel rollout",
+        "kneeling rollout"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "lats",
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Kneel on a pad, wheel under the shoulders, pelvis tucked. Roll out only as far as you can hold the tuck, then pull back with the abs rather than the hips.",
+      "cues": [
+        "Tuck the pelvis before you move",
+        "Stop where the low back would arch",
+        "Pull the wheel back by shortening the abs, not by sitting into the hips"
+      ],
+      "substitutions": [
+        "weighted-plank",
+        "cable-crunch",
+        "hanging-leg-raise",
+        "plank"
+      ]
+    },
+    {
+      "slug": "arnold-press",
+      "name": "Arnold Press",
+      "aliases": [
+        "arnold dumbbell press",
+        "rotational shoulder press"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "side_delts",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Start with the palms facing you at chin height, rotate the palms out as you press overhead, and reverse the rotation on the way down. Keep the load moderate.",
+      "cues": [
+        "Rotate smoothly, do not whip the wrists",
+        "Back stays on the pad",
+        "Lighter weight than a straight press"
+      ],
+      "substitutions": [
+        "seated-dumbbell-shoulder-press",
+        "machine-shoulder-press",
+        "dumbbell-lateral-raise"
+      ]
+    },
+    {
+      "slug": "assisted-pull-up-machine",
+      "name": "Assisted Pull-Up Machine",
+      "aliases": [
+        "gravitron",
+        "machine assisted pull-up",
+        "counterweight pull-up"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Set the counterweight so the last two reps are hard, kneel or stand on the pad, and take a full hang before each rep. Reduce assistance weight over time.",
+      "cues": [
+        "Let the arms straighten fully at the bottom",
+        "Pull the elbows down, not the chin up",
+        "Log the assistance so you can subtract from it weekly"
+      ],
+      "substitutions": [
+        "band-assisted-pull-up",
+        "lat-pulldown",
+        "pull-up",
+        "neutral-grip-lat-pulldown"
+      ]
+    },
+    {
+      "slug": "band-chest-press",
+      "name": "Band Chest Press",
+      "aliases": [
+        "banded press",
+        "resistance band chest press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Anchor a band behind you at chest height or run it across the upper back. Press forward and slightly in, resisting the band on the way back to a chest-high start.",
+      "cues": [
+        "Step out until there is tension at the start",
+        "Press slightly inward at the finish",
+        "Fight the band back, do not let it snap you"
+      ],
+      "substitutions": [
+        "push-up",
+        "dumbbell-bench-press",
+        "machine-chest-press"
+      ]
+    },
+    {
+      "slug": "band-lateral-raise",
+      "name": "Band Lateral Raise",
+      "aliases": [
+        "banded side raise",
+        "resistance band lateral raise"
+      ],
+      "primaryMuscles": [
+        "side_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 25,
+      "restSeconds": 60,
+      "setup": "Stand on the middle of a light band with a handle or end in each hand. Raise out to shoulder height against increasing band tension, then lower slowly.",
+      "cues": [
+        "Choose a band you can control at the top",
+        "Lead with the elbows",
+        "Pause a beat at shoulder height"
+      ],
+      "substitutions": [
+        "dumbbell-lateral-raise",
+        "cable-lateral-raise",
+        "machine-lateral-raise"
+      ]
+    },
+    {
+      "slug": "band-lateral-walk",
+      "name": "Band Lateral Walk",
+      "aliases": [
+        "monster walk",
+        "banded side step",
+        "crab walk"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 45,
+      "setup": "Loop a band just above the knees or around the ankles, stand in a quarter squat with feet hip width. Step sideways against the band keeping constant tension.",
+      "cues": [
+        "Feet never come closer than hip width",
+        "Stay low, hips back",
+        "Step with control, no shuffling"
+      ],
+      "substitutions": [
+        "machine-hip-abduction",
+        "cable-glute-kickback",
+        "glute-bridge",
+        "dumbbell-step-up"
+      ]
+    },
+    {
+      "slug": "band-pallof-press",
+      "name": "Band Pallof Press",
+      "aliases": [
+        "banded anti-rotation press",
+        "resistance band pallof"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "band",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 60,
+      "setup": "Anchor a band at chest height, stand side-on with tension already in it, and press the handle straight out from the sternum. The home-gym version of the cable pallof. Reps per side.",
+      "cues": [
+        "Step out until the band is tight at the chest",
+        "Square the hips, resist the turn",
+        "Press slow, return slower"
+      ],
+      "substitutions": [
+        "cable-pallof-press",
+        "side-plank",
+        "dead-bug",
+        "cable-woodchopper"
+      ]
+    },
+    {
+      "slug": "band-pull-apart",
+      "name": "Band Pull-Apart",
+      "aliases": [
+        "pull apart",
+        "band rear delt pull-apart"
+      ],
+      "primaryMuscles": [
+        "rear_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 15,
+      "repHigh": 25,
+      "restSeconds": 45,
+      "setup": "Hold a light band at shoulder height with arms straight. Pull the band apart until it touches the chest, then return under control without letting it snap back.",
+      "cues": [
+        "Arms stay straight the whole set",
+        "Touch the chest, pause, resist the return",
+        "Ribs down, no arching to finish the rep"
+      ],
+      "substitutions": [
+        "face-pull",
+        "dumbbell-rear-delt-fly",
+        "reverse-pec-deck",
+        "cable-rear-delt-fly"
+      ]
+    },
+    {
+      "slug": "band-seated-row",
+      "name": "Band Seated Row",
+      "aliases": [
+        "resistance band row",
+        "seated band row",
+        "floor band row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Sit on the floor with legs extended and a band looped around the feet or an anchor. Sit tall and row the handles to the ribs against band tension.",
+      "cues": [
+        "Start with the band already under tension",
+        "Pull to the lower ribs, pause, resist the return",
+        "Sit tall rather than leaning back to add range"
+      ],
+      "substitutions": [
+        "inverted-row",
+        "cable-seated-row",
+        "dumbbell-row",
+        "chest-supported-dumbbell-row"
+      ]
+    },
+    {
+      "slug": "band-triceps-pushdown",
+      "name": "Band Triceps Pushdown",
+      "aliases": [
+        "banded pushdown",
+        "resistance band triceps extension"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Anchor a band overhead in a door or on a rack. Elbows at the sides, extend down to lockout and resist the band on the way back up.",
+      "cues": [
+        "Elbows pinned, only the forearms move",
+        "Peak tension is at lockout, hold it a beat",
+        "Step closer to reduce tension if form breaks"
+      ],
+      "substitutions": [
+        "cable-triceps-pushdown",
+        "dumbbell-overhead-triceps-extension",
+        "diamond-push-up"
+      ]
+    },
+    {
+      "slug": "band-assisted-pull-up",
+      "name": "Band-Assisted Pull-Up",
+      "aliases": [
+        "banded pull-up",
+        "assisted pull-up with band"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "band",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Loop a band over the bar and place a knee or foot in it. The band helps most at the bottom, so pick the lightest band that still lets you finish every rep.",
+      "cues": [
+        "Keep tension on the band so it does not snap you upward",
+        "Pause briefly at the top",
+        "Drop to a lighter band as reps get easy"
+      ],
+      "substitutions": [
+        "assisted-pull-up-machine",
+        "lat-pulldown",
+        "pull-up",
+        "inverted-row"
+      ]
+    },
+    {
+      "slug": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "aliases": [
+        "bench press",
+        "flat bench",
+        "flat barbell press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 5,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Eyes under the bar, feet flat, shoulder blades pulled back and down. Grip so the forearms are vertical at chest contact, lower to the sternum, press back over the shoulder joint.",
+      "cues": [
+        "Bend the bar apart",
+        "Keep the shoulder blades tucked into the bench",
+        "Touch the same spot every rep"
+      ],
+      "substitutions": [
+        "dumbbell-bench-press",
+        "machine-chest-press",
+        "smith-machine-bench-press"
+      ]
+    },
+    {
+      "slug": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": [
+        "straight bar curl",
+        "standing barbell curl",
+        "BB curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Stand with a shoulder-width underhand grip, elbows at the sides. Curl the bar to chest height without letting the elbows drift forward, then lower to full extension.",
+      "cues": [
+        "Elbows pinned to the ribs",
+        "No hip swing, the torso stays still",
+        "Straighten the arms fully at the bottom"
+      ],
+      "substitutions": [
+        "ez-bar-curl",
+        "dumbbell-curl",
+        "cable-curl",
+        "ez-bar-preacher-curl"
+      ]
+    },
+    {
+      "slug": "barbell-good-morning",
+      "name": "Barbell Good Morning",
+      "aliases": [
+        "good morning"
+      ],
+      "primaryMuscles": [
+        "hamstrings",
+        "lower_back"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 3,
+      "hypertrophyRating": 3,
+      "fatigueCost": 4,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 10,
+      "restSeconds": 150,
+      "setup": "Bar on the upper back as in a squat, knees slightly bent. Hinge the hips back until the torso is near parallel with a rigid spine, then drive the hips back under the bar.",
+      "cues": [
+        "Brace before every rep, load is deceptive",
+        "Hips back, chest down as one unit",
+        "Stop the moment the back wants to round"
+      ],
+      "substitutions": [
+        "barbell-romanian-deadlift",
+        "back-extension",
+        "stiff-leg-deadlift",
+        "cable-pull-through"
+      ]
+    },
+    {
+      "slug": "barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "aliases": [
+        "hip thrust",
+        "loaded hip thrust"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "quads"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Shoulder blades on a bench, bar padded across the hips, feet flat and shin vertical at the top. Drive the hips up to a flat torso, ribs down, then lower under control.",
+      "cues": [
+        "Chin tucked, ribs pulled down",
+        "Finish with a hard glute squeeze, not a low-back arch",
+        "Heels drive, knees push out"
+      ],
+      "substitutions": [
+        "machine-hip-thrust",
+        "glute-bridge",
+        "cable-pull-through",
+        "back-extension"
+      ]
+    },
+    {
+      "slug": "barbell-overhead-press",
+      "name": "Barbell Overhead Press",
+      "aliases": [
+        "overhead press",
+        "military press",
+        "standing press",
+        "OHP"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "side_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 3,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Bar on the front delts, grip just outside the shoulders, glutes and abs braced. Move the head back, press the bar past the face, then finish with the bar over the mid foot.",
+      "cues": [
+        "Squeeze the glutes so the low back does not take the load",
+        "Head through once the bar clears the forehead",
+        "Finish with the biceps by the ears"
+      ],
+      "substitutions": [
+        "seated-dumbbell-shoulder-press",
+        "machine-shoulder-press",
+        "push-press"
+      ]
+    },
+    {
+      "slug": "barbell-romanian-deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "aliases": [
+        "RDL",
+        "romanian deadlift"
+      ],
+      "primaryMuscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "lower_back",
+        "upper_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 5,
+      "fatigueCost": 4,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Start standing with the bar at the hips, knees softly bent and fixed. Push the hips back and lower the bar down the thighs until the hamstrings are fully loaded, then drive the hips forward.",
+      "cues": [
+        "Hips travel back, not down",
+        "Bar stays in contact with the legs",
+        "Stop where the stretch ends, not where the floor is"
+      ],
+      "substitutions": [
+        "dumbbell-romanian-deadlift",
+        "stiff-leg-deadlift",
+        "barbell-good-morning",
+        "seated-leg-curl"
+      ]
+    },
+    {
+      "slug": "barbell-row",
+      "name": "Barbell Row",
+      "aliases": [
+        "bent-over row",
+        "bent over barbell row",
+        "BB row"
+      ],
+      "primaryMuscles": [
+        "lats",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "forearms",
+        "lower_back",
+        "rear_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Hinge to roughly 45 degrees with a neutral spine and the bar over midfoot. Row to the lower ribs and control the bar back to arms straight without losing torso angle.",
+      "cues": [
+        "Set the torso angle first, then let the bar move",
+        "Row to the belly button, not the chest",
+        "Stop the set when the torso starts rising to help"
+      ],
+      "substitutions": [
+        "pendlay-row",
+        "dumbbell-row",
+        "t-bar-row",
+        "chest-supported-dumbbell-row"
+      ]
+    },
+    {
+      "slug": "barbell-seal-row",
+      "name": "Barbell Seal Row",
+      "aliases": [
+        "seal row",
+        "prone barbell row",
+        "bench-supported barbell row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Lie face down on a raised flat bench with the bar hanging below. Row the bar to the bench underside with zero help from the hips or legs.",
+      "cues": [
+        "No body English at all, that is the point",
+        "Full arm extension at the bottom",
+        "Pause briefly at the top of each rep"
+      ],
+      "substitutions": [
+        "chest-supported-dumbbell-row",
+        "machine-row",
+        "pendlay-row",
+        "cable-seated-row"
+      ]
+    },
+    {
+      "slug": "barbell-shrug",
+      "name": "Barbell Shrug",
+      "aliases": [
+        "shrug",
+        "trap shrug",
+        "standing barbell shrug"
+      ],
+      "primaryMuscles": [
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Stand holding a barbell at arms length, straps optional. Shrug the shoulders straight up toward the ears, pause, and lower until the traps stretch.",
+      "cues": [
+        "Straight up and down, no rolling the shoulders",
+        "Pause a beat at the top of every rep",
+        "Use straps so grip is not the limiting factor"
+      ],
+      "substitutions": [
+        "dumbbell-shrug",
+        "dumbbell-farmers-carry",
+        "cable-seated-row",
+        "face-pull"
+      ]
+    },
+    {
+      "slug": "barbell-wrist-curl",
+      "name": "Barbell Wrist Curl",
+      "aliases": [
+        "wrist curl",
+        "forearm curl",
+        "seated wrist curl"
+      ],
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Sit with forearms resting on the thighs or a bench, palms up, wrists just past the edge. Let the bar roll to the fingers, then curl it back up with the wrists.",
+      "cues": [
+        "Let the wrist extend fully at the bottom",
+        "Forearms stay flat and still on the pad",
+        "Slow tempo, this joint does not like heavy jerks"
+      ],
+      "substitutions": [
+        "dumbbell-reverse-wrist-curl",
+        "dumbbell-farmers-carry",
+        "ez-bar-reverse-curl",
+        "hammer-curl"
+      ]
+    },
+    {
+      "slug": "bayesian-cable-curl",
+      "name": "Bayesian Cable Curl",
+      "aliases": [
+        "behind-the-body cable curl",
+        "bayesian curl",
+        "single-arm behind body curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "intermediate",
+      "strengthRating": 1,
+      "hypertrophyRating": 5,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Face away from a low pulley with a single handle, arm behind the torso and cable running past the hip. Curl from that stretched behind-body position with the elbow fixed.",
+      "cues": [
+        "Upper arm stays behind the body the whole rep",
+        "Step forward until the stretch loads at the bottom",
+        "Light weight, strict elbow, slow eccentric"
+      ],
+      "substitutions": [
+        "incline-dumbbell-curl",
+        "cable-curl",
+        "dumbbell-curl",
+        "ez-bar-preacher-curl"
+      ]
+    },
+    {
+      "slug": "belt-squat",
+      "name": "Belt Squat",
+      "aliases": [
+        "belt squat machine",
+        "hip belt squat"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Belt around the hips with the load hanging below you, feet on the platform at squat width. Squat to full depth with a tall torso and no bar on your back.",
+      "cues": [
+        "Let the load pull the hips down",
+        "Stay upright, this is a quad movement",
+        "Full depth, controlled turnaround"
+      ],
+      "substitutions": [
+        "hack-squat",
+        "leg-press",
+        "goblet-squat",
+        "high-bar-back-squat"
+      ]
+    },
+    {
+      "slug": "bench-dip",
+      "name": "Bench Dip",
+      "aliases": [
+        "tricep bench dip",
+        "chair dip"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "chest"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Hands on a bench behind you, heels on the floor or a second bench. Lower until the upper arms are near parallel, then press up. Stop early if the front of the shoulder complains.",
+      "cues": [
+        "Stay close to the bench, do not drift forward",
+        "Chest up, shoulders down",
+        "Do not chase depth here"
+      ],
+      "substitutions": [
+        "diamond-push-up",
+        "cable-triceps-pushdown",
+        "dip"
+      ]
+    },
+    {
+      "slug": "bicycle-crunch",
+      "name": "Bicycle Crunch",
+      "aliases": [
+        "alternating elbow-to-knee crunch"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 45,
+      "setup": "Lie on your back, shoulder blades off the floor. Alternate bringing a shoulder toward the opposite knee while the other leg extends. Count reps per side.",
+      "cues": [
+        "Rotate from the ribs, not the elbows",
+        "Move slowly enough to feel each side",
+        "Keep the low back pinned down"
+      ],
+      "substitutions": [
+        "crunch",
+        "dead-bug",
+        "russian-twist",
+        "reverse-crunch"
+      ]
+    },
+    {
+      "slug": "bird-dog",
+      "name": "Bird Dog",
+      "aliases": [
+        "quadruped opposite arm and leg reach"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 1,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 45,
+      "setup": "On hands and knees, hands under shoulders. Extend one arm and the opposite leg to full length without letting the hips tip, then switch. Reps per side.",
+      "cues": [
+        "Keep the hips level, imagine a glass of water on the low back",
+        "Reach long instead of lifting high",
+        "Pause a beat at full extension"
+      ],
+      "substitutions": [
+        "dead-bug",
+        "plank",
+        "side-plank",
+        "band-pallof-press"
+      ]
+    },
+    {
+      "slug": "box-squat",
+      "name": "Box Squat",
+      "aliases": [
+        "barbell box squat"
+      ],
+      "primaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 3,
+      "fatigueCost": 4,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 210,
+      "setup": "Set a box that puts you at or just below parallel. Sit back onto it under control, stay tight and braced while touching, then stand without rocking or bouncing.",
+      "cues": [
+        "Sit back, not straight down",
+        "Touch the box, do not relax on it",
+        "Push the floor away hard off the box"
+      ],
+      "substitutions": [
+        "low-bar-back-squat",
+        "pause-squat",
+        "high-bar-back-squat",
+        "belt-squat"
+      ]
+    },
+    {
+      "slug": "bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "aliases": [
+        "rear-foot-elevated split squat",
+        "RFESS",
+        "dumbbell bulgarian split squat"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "lunge",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 5,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Rear foot on a bench about knee height, front foot far enough forward that the shin stays near vertical at the bottom. Dumbbells at the sides, descend until the rear knee is just off the floor.",
+      "cues": [
+        "All the weight through the front heel and midfoot",
+        "Slight forward lean for more glute",
+        "Full depth before you add load"
+      ],
+      "substitutions": [
+        "dumbbell-split-squat",
+        "dumbbell-reverse-lunge",
+        "dumbbell-step-up",
+        "hack-squat"
+      ]
+    },
+    {
+      "slug": "cable-crunch",
+      "name": "Cable Crunch",
+      "aliases": [
+        "kneeling cable crunch",
+        "rope crunch"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Kneel facing away from or under a high pulley, rope by the ears, hips fixed. Crunch the ribs toward the pelvis and return until the abs are fully lengthened.",
+      "cues": [
+        "Hips stay put, only the spine moves",
+        "Round down rib by rib",
+        "Let the weight pull you into a stretch at the top"
+      ],
+      "substitutions": [
+        "machine-crunch",
+        "ab-wheel-rollout",
+        "crunch",
+        "decline-sit-up"
+      ]
+    },
+    {
+      "slug": "cable-curl",
+      "name": "Cable Curl",
+      "aliases": [
+        "low pulley curl",
+        "standing cable curl",
+        "cable bar curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Stand a step back from a low pulley with a straight or EZ attachment. Curl with elbows at the sides; the cable keeps tension on at the bottom where dumbbells lose it.",
+      "cues": [
+        "Stay far enough back that tension never goes slack",
+        "Elbows fixed, only the forearms move",
+        "Resist the stack on the way down"
+      ],
+      "substitutions": [
+        "bayesian-cable-curl",
+        "ez-bar-curl",
+        "dumbbell-curl",
+        "barbell-curl"
+      ]
+    },
+    {
+      "slug": "face-pull",
+      "name": "Cable Face Pull",
+      "aliases": [
+        "rope face pull",
+        "rear delt face pull"
+      ],
+      "primaryMuscles": [
+        "rear_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Set a rope at about face height. Step back to load the cable, then pull the rope toward the forehead with the hands separating and the elbows staying high.",
+      "cues": [
+        "Elbows stay at or above shoulder height",
+        "Pull the rope apart as it reaches your face",
+        "Light load, strict tempo, no leaning back"
+      ],
+      "substitutions": [
+        "cable-rear-delt-fly",
+        "reverse-pec-deck",
+        "band-pull-apart",
+        "dumbbell-rear-delt-fly"
+      ]
+    },
+    {
+      "slug": "cable-fly",
+      "name": "Cable Fly",
+      "aliases": [
+        "cable crossover",
+        "cable chest fly",
+        "standing cable fly"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Set both pulleys at shoulder height, stagger the stance, and hold a soft elbow bend throughout. Bring the handles together in front of the sternum, then let them travel back into a stretch.",
+      "cues": [
+        "Fixed elbow angle, the movement happens at the shoulder",
+        "Reach for the stretch, do not just let the arms fall back",
+        "Squeeze for a beat at the finish"
+      ],
+      "substitutions": [
+        "pec-deck",
+        "dumbbell-fly",
+        "low-to-high-cable-fly"
+      ]
+    },
+    {
+      "slug": "cable-glute-kickback",
+      "name": "Cable Glute Kickback",
+      "aliases": [
+        "cable kickback",
+        "standing hip extension"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 60,
+      "setup": "Ankle strap on a low pulley, face the stack and hold on with a slight forward lean. Drive the working leg back and up from the hip without arching the low back.",
+      "cues": [
+        "Movement comes from the hip, not the spine",
+        "Squeeze at the top for a beat",
+        "Let the leg come fully forward between reps"
+      ],
+      "substitutions": [
+        "machine-hip-thrust",
+        "barbell-hip-thrust",
+        "glute-bridge",
+        "cable-pull-through"
+      ]
+    },
+    {
+      "slug": "cable-lateral-raise",
+      "name": "Cable Lateral Raise",
+      "aliases": [
+        "single arm cable side raise",
+        "cable side lateral"
+      ],
+      "primaryMuscles": [
+        "side_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 5,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Pulley at the lowest setting, cable running behind the body, working arm on the far side. Raise out to shoulder height with a fixed soft elbow and resist all the way down.",
+      "cues": [
+        "Cable behind the hip so there is tension at the bottom",
+        "Hold the rack lightly, do not lean away and swing",
+        "Three seconds down every rep"
+      ],
+      "substitutions": [
+        "dumbbell-lateral-raise",
+        "machine-lateral-raise",
+        "band-lateral-raise"
+      ]
+    },
+    {
+      "slug": "cable-overhead-triceps-extension",
+      "name": "Cable Overhead Triceps Extension",
+      "aliases": [
+        "overhead rope extension",
+        "cable overhead extension"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 5,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Face away from a low or mid pulley with a rope, arms overhead, elbows beside the ears. Let the hands travel behind the head into a stretch, then extend to lockout.",
+      "cues": [
+        "Elbows stay narrow, next to the ears",
+        "Feel the long head stretch behind the head",
+        "Torso leans forward and stays there"
+      ],
+      "substitutions": [
+        "dumbbell-overhead-triceps-extension",
+        "ez-bar-skull-crusher",
+        "cable-triceps-pushdown"
+      ]
+    },
+    {
+      "slug": "cable-pallof-press",
+      "name": "Cable Pallof Press",
+      "aliases": [
+        "pallof press",
+        "anti-rotation press"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 60,
+      "setup": "Stand side-on to a chest-height pulley, handle at the sternum with both hands. Press straight out and resist the pull that tries to rotate you, then return. Reps per side.",
+      "cues": [
+        "Ribs down, glutes tight before you press",
+        "Fight the rotation, do not chase range",
+        "Hold two seconds at full extension"
+      ],
+      "substitutions": [
+        "band-pallof-press",
+        "side-plank",
+        "dumbbell-suitcase-carry",
+        "cable-woodchopper"
+      ]
+    },
+    {
+      "slug": "cable-pull-through",
+      "name": "Cable Pull-Through",
+      "aliases": [
+        "pull through",
+        "rope pull-through"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Rope on a low pulley, face away and pass it between the legs. Walk out to tension, hinge the hips back until the hamstrings load, then snap the hips forward to standing.",
+      "cues": [
+        "Arms stay passive, hips do the work",
+        "Hinge back, do not squat down",
+        "Stand tall and squeeze, no layback"
+      ],
+      "substitutions": [
+        "barbell-hip-thrust",
+        "dumbbell-romanian-deadlift",
+        "kettlebell-swing",
+        "glute-bridge"
+      ]
+    },
+    {
+      "slug": "cable-rear-delt-fly",
+      "name": "Cable Rear-Delt Fly",
+      "aliases": [
+        "cross-body cable reverse fly",
+        "cable reverse fly",
+        "cable rear delt"
+      ],
+      "primaryMuscles": [
+        "rear_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Set a single handle at shoulder height and grab it with the opposite hand across the body. Sweep the arm out and back with a fixed soft elbow.",
+      "cues": [
+        "Start with the hand across the chest",
+        "Sweep out and slightly back, stop at torso level",
+        "Keep the torso square, no rotating to finish reps"
+      ],
+      "substitutions": [
+        "reverse-pec-deck",
+        "dumbbell-rear-delt-fly",
+        "face-pull",
+        "band-pull-apart"
+      ]
+    },
+    {
+      "slug": "cable-rope-hammer-curl",
+      "name": "Cable Rope Hammer Curl",
+      "aliases": [
+        "rope curl",
+        "cable neutral-grip curl",
+        "rope hammer curl"
+      ],
+      "primaryMuscles": [
+        "biceps",
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Attach a rope to a low pulley and hold both ends with a neutral grip. Curl up keeping the elbows at the sides, spreading the rope slightly at the top.",
+      "cues": [
+        "Thumbs up through the whole range",
+        "Elbows stay at the ribs, torso upright",
+        "Cable keeps tension at the bottom, so do not rest there"
+      ],
+      "substitutions": [
+        "hammer-curl",
+        "cable-curl",
+        "ez-bar-reverse-curl",
+        "dumbbell-curl"
+      ]
+    },
+    {
+      "slug": "cable-triceps-pushdown",
+      "name": "Cable Triceps Pushdown",
+      "aliases": [
+        "triceps pushdown",
+        "rope pushdown",
+        "pressdown"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "High pulley with a rope or straight bar, elbows pinned to the sides, slight forward lean. Extend to full lockout, then let the forearms return to about 90 degrees.",
+      "cues": [
+        "Upper arms stay glued to the ribs",
+        "Full lockout, brief squeeze",
+        "Do not turn it into a chest press"
+      ],
+      "substitutions": [
+        "band-triceps-pushdown",
+        "ez-bar-skull-crusher",
+        "cable-overhead-triceps-extension"
+      ]
+    },
+    {
+      "slug": "cable-woodchopper",
+      "name": "Cable Woodchopper",
+      "aliases": [
+        "cable chop",
+        "high-to-low chop",
+        "wood chop"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "intermediate",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 60,
+      "setup": "Set a high pulley, stand side-on with feet wide, and pull the handle diagonally across the body to the opposite hip. Rotate through the trunk and let the back foot pivot. Reps per side.",
+      "cues": [
+        "Arms stay long, the trunk does the work",
+        "Pivot the back foot so the knee is not twisted",
+        "Control the return, do not let the stack yank you back"
+      ],
+      "substitutions": [
+        "cable-pallof-press",
+        "band-pallof-press",
+        "russian-twist",
+        "dumbbell-side-bend"
+      ]
+    },
+    {
+      "slug": "captains-chair-knee-raise",
+      "name": "Captain's Chair Knee Raise",
+      "aliases": [
+        "vertical bench knee raise",
+        "roman chair knee raise"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Support on the forearm pads with the back flat against the pad. Raise the knees past the hips by curling the pelvis, then lower slowly.",
+      "cues": [
+        "Keep the low back on the pad",
+        "Finish each rep with a pelvic curl",
+        "Do not push down through the arms to cheat the legs up"
+      ],
+      "substitutions": [
+        "hanging-knee-raise",
+        "hanging-leg-raise",
+        "reverse-crunch",
+        "cable-crunch"
+      ]
+    },
+    {
+      "slug": "chest-supported-dumbbell-row",
+      "name": "Chest-Supported Dumbbell Row",
+      "aliases": [
+        "incline bench row",
+        "prone dumbbell row",
+        "incline dumbbell row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 5,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Lie chest-down on a bench set to about 30 to 45 degrees with dumbbells hanging. Row to the hips with the chest staying in contact with the pad the whole set.",
+      "cues": [
+        "Chest never leaves the pad",
+        "Let the arms hang fully between reps",
+        "Elbows track about 45 degrees from the torso"
+      ],
+      "substitutions": [
+        "machine-row",
+        "barbell-seal-row",
+        "dumbbell-row",
+        "cable-seated-row"
+      ]
+    },
+    {
+      "slug": "machine-row",
+      "name": "Chest-Supported Machine Row",
+      "aliases": [
+        "hammer strength row",
+        "plate-loaded row",
+        "seated machine row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Set the seat so the handles line up with your lower chest. Keep the chest on the pad and pull the handles back until the elbows pass the torso.",
+      "cues": [
+        "Seat height sets the elbow path, adjust it first",
+        "Chest stays pinned to the pad",
+        "Let the handles pull the shoulders forward at the bottom"
+      ],
+      "substitutions": [
+        "chest-supported-dumbbell-row",
+        "cable-seated-row",
+        "barbell-seal-row",
+        "dumbbell-row"
+      ]
+    },
+    {
+      "slug": "chin-up",
+      "name": "Chin-Up",
+      "aliases": [
+        "chinup",
+        "supinated pull-up",
+        "underhand pull-up"
+      ],
+      "primaryMuscles": [
+        "lats",
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "forearms",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 150,
+      "setup": "Grip the bar underhand at about shoulder width. Hang fully, then pull until your collarbone approaches the bar, keeping ribs down rather than arching hard.",
+      "cues": [
+        "Drive elbows down and slightly back",
+        "Squeeze the bar to wake the arms up",
+        "Full hang at the bottom, no bouncing"
+      ],
+      "substitutions": [
+        "pull-up",
+        "neutral-grip-lat-pulldown",
+        "lat-pulldown",
+        "band-assisted-pull-up"
+      ]
+    },
+    {
+      "slug": "close-grip-bench-press",
+      "name": "Close-Grip Bench Press",
+      "aliases": [
+        "close grip bench",
+        "narrow grip bench press"
+      ],
+      "primaryMuscles": [
+        "triceps",
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 3,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Grip roughly shoulder width, wrists stacked over the elbows. Tuck the elbows to about 30 degrees, touch the lower chest, and press back with the triceps driving lockout.",
+      "cues": [
+        "Shoulder width, not hands touching",
+        "Elbows tucked close to the ribs",
+        "Drive the lockout with the triceps"
+      ],
+      "substitutions": [
+        "jm-press",
+        "barbell-bench-press",
+        "dip",
+        "ez-bar-skull-crusher"
+      ]
+    },
+    {
+      "slug": "concentration-curl",
+      "name": "Concentration Curl",
+      "aliases": [
+        "seated concentration curl",
+        "elbow-on-thigh curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Sit on a bench, lean forward, and brace the back of the upper arm against the inner thigh. Curl the dumbbell up to the shoulder and lower to full extension.",
+      "cues": [
+        "The braced arm cannot move, only the forearm",
+        "Squeeze hard at the top for a beat",
+        "Straighten completely before the next rep"
+      ],
+      "substitutions": [
+        "dumbbell-curl",
+        "ez-bar-preacher-curl",
+        "cable-curl",
+        "spider-curl"
+      ]
+    },
+    {
+      "slug": "conventional-deadlift",
+      "name": "Conventional Deadlift",
+      "aliases": [
+        "deadlift",
+        "barbell deadlift"
+      ],
+      "primaryMuscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "lower_back",
+        "upper_back",
+        "quads",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 5,
+      "hypertrophyRating": 2,
+      "fatigueCost": 5,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 240,
+      "setup": "Bar over midfoot, feet hip width, hands just outside the legs. Take the slack out of the bar, set a flat back and braced trunk, then push the floor away and stand.",
+      "cues": [
+        "Pull the slack out before you pull the bar",
+        "Chest up, lats holding the bar close",
+        "Finish with the glutes, not a layback"
+      ],
+      "substitutions": [
+        "trap-bar-deadlift",
+        "sumo-deadlift",
+        "barbell-romanian-deadlift",
+        "rack-pull"
+      ]
+    },
+    {
+      "slug": "crunch",
+      "name": "Crunch",
+      "aliases": [
+        "floor crunch",
+        "ab crunch"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Lie with knees bent and feet flat. Lift the shoulder blades off the floor by shortening the abs, pause, then lower under control. Hands rest at the temples, never pull the head.",
+      "cues": [
+        "Chin stays off the chest",
+        "Short range, hard squeeze",
+        "Lower slowly instead of bouncing"
+      ],
+      "substitutions": [
+        "machine-crunch",
+        "cable-crunch",
+        "reverse-crunch",
+        "decline-sit-up"
+      ]
+    },
+    {
+      "slug": "dead-bug",
+      "name": "Dead Bug",
+      "aliases": [
+        "deadbug",
+        "supine contralateral reach"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 10,
+      "restSeconds": 45,
+      "setup": "Lie on your back, arms up and knees over hips. Lower one arm and the opposite leg toward the floor while the low back stays flat, then return. Reps per side.",
+      "cues": [
+        "Low back glued to the floor",
+        "Exhale as the limbs extend",
+        "Shorten the range before you let the back arch"
+      ],
+      "substitutions": [
+        "bird-dog",
+        "plank",
+        "hollow-hold",
+        "band-pallof-press"
+      ]
+    },
+    {
+      "slug": "decline-barbell-bench-press",
+      "name": "Decline Barbell Bench Press",
+      "aliases": [
+        "decline bench press",
+        "decline press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 3,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Lock the legs in, get a handoff, and lower the bar to the lower chest. The shorter range lets you load heavy, so use a spotter and keep the bar path controlled.",
+      "cues": [
+        "Take a handoff rather than unracking cold",
+        "Lower to the bottom of the pecs",
+        "Keep the elbows under the bar"
+      ],
+      "substitutions": [
+        "barbell-bench-press",
+        "dip",
+        "machine-chest-press"
+      ]
+    },
+    {
+      "slug": "decline-sit-up",
+      "name": "Decline Sit-Up",
+      "aliases": [
+        "decline bench sit-up",
+        "weighted sit-up"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Hook the feet on a decline bench, knees bent. Sit up by rounding the spine first, then hinging at the hips. Hold a plate at the chest once bodyweight reps get easy.",
+      "cues": [
+        "Peel the spine off the pad",
+        "Do not yank on the neck",
+        "Control the descent, do not drop back"
+      ],
+      "substitutions": [
+        "cable-crunch",
+        "machine-crunch",
+        "crunch",
+        "hanging-leg-raise"
+      ]
+    },
+    {
+      "slug": "deficit-deadlift",
+      "name": "Deficit Deadlift",
+      "aliases": [
+        "deficit conventional deadlift"
+      ],
+      "primaryMuscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "lower_back",
+        "quads",
+        "upper_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 4,
+      "hypertrophyRating": 3,
+      "fatigueCost": 5,
+      "stretchEmphasis": true,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 240,
+      "setup": "Stand on a one to two inch platform and deadlift from the extra range. Load is lighter than your floor pull; stop using the deficit if your back rounds at the start.",
+      "cues": [
+        "Same flat back, longer range",
+        "Do not chase depth with a rounded spine",
+        "Slow off the floor, fast at the knees"
+      ],
+      "substitutions": [
+        "conventional-deadlift",
+        "stiff-leg-deadlift",
+        "barbell-romanian-deadlift",
+        "trap-bar-deadlift"
+      ]
+    },
+    {
+      "slug": "deficit-push-up",
+      "name": "Deficit Push-Up",
+      "aliases": [
+        "deep push up",
+        "push up on handles",
+        "dumbbell handle push up"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Set hands on parallettes, dumbbells, or low boxes so the chest can travel below the hands. Lower under control into the stretch, then press back to lockout.",
+      "cues": [
+        "Sink until you feel the chest lengthen",
+        "Keep the hips in line with the shoulders",
+        "Do not bounce out of the bottom"
+      ],
+      "substitutions": [
+        "push-up",
+        "dumbbell-fly",
+        "dip"
+      ]
+    },
+    {
+      "slug": "diamond-push-up",
+      "name": "Diamond Push-Up",
+      "aliases": [
+        "close grip push up",
+        "triangle push up"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "front_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Hands under the sternum with the index fingers and thumbs near each other. Keep the elbows tucked close to the ribs and lower the chest to the hands.",
+      "cues": [
+        "Elbows brush the ribs on the way down",
+        "Hips in line with the shoulders",
+        "Push all the way to lockout"
+      ],
+      "substitutions": [
+        "close-grip-bench-press",
+        "bench-dip",
+        "cable-triceps-pushdown"
+      ]
+    },
+    {
+      "slug": "dip",
+      "name": "Dip",
+      "aliases": [
+        "chest dip",
+        "parallel bar dip",
+        "bar dip"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Support yourself on parallel bars, lean the torso forward about 30 degrees and let the elbows travel back as you descend to upper arms parallel with the floor.",
+      "cues": [
+        "Lean forward for chest, stay upright for triceps",
+        "Stop at parallel unless the shoulders are healthy and warm",
+        "Shoulders down, away from the ears"
+      ],
+      "substitutions": [
+        "weighted-dip",
+        "decline-barbell-bench-press",
+        "machine-chest-press"
+      ]
+    },
+    {
+      "slug": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "aliases": [
+        "flat dumbbell press",
+        "db bench"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Kick the dumbbells into place with the knees, set the shoulder blades, and lower until the handles are level with the chest. Press up and slightly together without clanging the bells.",
+      "cues": [
+        "Wrists stacked over the elbows",
+        "Lower until you feel the chest lengthen",
+        "Stop just short of locking them together"
+      ],
+      "substitutions": [
+        "barbell-bench-press",
+        "machine-chest-press",
+        "push-up"
+      ]
+    },
+    {
+      "slug": "dumbbell-curl",
+      "name": "Dumbbell Curl",
+      "aliases": [
+        "standing dumbbell curl",
+        "supinating curl",
+        "alternating dumbbell curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Stand with a dumbbell in each hand, palms forward or rotating up as you curl. Keep elbows at the sides and lower under control to straight arms.",
+      "cues": [
+        "Supinate as you curl so the palm faces up at the top",
+        "Elbows stay back, no swinging the weights",
+        "Full extension at the bottom of every rep"
+      ],
+      "substitutions": [
+        "ez-bar-curl",
+        "barbell-curl",
+        "cable-curl",
+        "incline-dumbbell-curl"
+      ]
+    },
+    {
+      "slug": "dumbbell-farmers-carry",
+      "name": "Dumbbell Farmer's Carry",
+      "aliases": [
+        "farmers walk",
+        "farmer carry",
+        "loaded carry"
+      ],
+      "primaryMuscles": [
+        "forearms",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "quads"
+      ],
+      "mechanics": "compound",
+      "pattern": "carry",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 3,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 30,
+      "repHigh": 60,
+      "restSeconds": 120,
+      "setup": "Pick up a heavy dumbbell in each hand with a flat back, stand tall, and walk in a straight line with short controlled steps. Reps are seconds of walking.",
+      "cues": [
+        "Chest up, shoulders back and down",
+        "Short steps, no leaning",
+        "Set the bells down before the grip fails outright"
+      ],
+      "substitutions": [
+        "trap-bar-farmers-walk",
+        "dumbbell-suitcase-carry",
+        "kettlebell-front-rack-carry",
+        "dumbbell-overhead-carry"
+      ]
+    },
+    {
+      "slug": "dumbbell-floor-press",
+      "name": "Dumbbell Floor Press",
+      "aliases": [
+        "floor press",
+        "db floor press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Lie on the floor with knees bent, dumbbells over the chest. Lower until the upper arms touch the floor, pause briefly, then press. No bench needed and the range is shoulder friendly.",
+      "cues": [
+        "Pause when the triceps touch the floor",
+        "Keep the elbows about 45 degrees out",
+        "Press through the mid palm"
+      ],
+      "substitutions": [
+        "dumbbell-bench-press",
+        "push-up",
+        "machine-chest-press"
+      ]
+    },
+    {
+      "slug": "dumbbell-fly",
+      "name": "Dumbbell Fly",
+      "aliases": [
+        "flat dumbbell fly",
+        "db fly",
+        "chest fly"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Lie flat with the dumbbells over the chest and a soft, fixed elbow bend. Open the arms wide until the chest is stretched, then bring them back together over the sternum.",
+      "cues": [
+        "Elbows stay slightly bent and fixed",
+        "Stop the descent where the stretch is strong, not painful",
+        "Leave the last few inches of the squeeze, tension is at the bottom"
+      ],
+      "substitutions": [
+        "cable-fly",
+        "pec-deck",
+        "incline-dumbbell-fly"
+      ]
+    },
+    {
+      "slug": "dumbbell-front-raise",
+      "name": "Dumbbell Front Raise",
+      "aliases": [
+        "front raise",
+        "db front raise"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "side_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Dumbbells in front of the thighs, thumbs up or palms down. Raise to about eye level with a soft elbow, then lower under control without letting the weight drop.",
+      "cues": [
+        "Ribs down, no leaning back",
+        "Stop at eye level",
+        "Alternate arms if the low back wants to help"
+      ],
+      "substitutions": [
+        "dumbbell-lateral-raise",
+        "seated-dumbbell-shoulder-press",
+        "landmine-press"
+      ]
+    },
+    {
+      "slug": "dumbbell-lateral-raise",
+      "name": "Dumbbell Lateral Raise",
+      "aliases": [
+        "side raise",
+        "db lateral raise",
+        "side lateral"
+      ],
+      "primaryMuscles": [
+        "side_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Stand tall with a small forward lean, dumbbells at the sides, elbows slightly bent. Raise the arms out to shoulder height leading with the elbows, then lower slowly.",
+      "cues": [
+        "Lead with the elbow, the hand follows",
+        "Stop at shoulder height",
+        "No swinging, if the hips move the weight is too heavy"
+      ],
+      "substitutions": [
+        "cable-lateral-raise",
+        "machine-lateral-raise",
+        "band-lateral-raise"
+      ]
+    },
+    {
+      "slug": "dumbbell-overhead-carry",
+      "name": "Dumbbell Overhead Carry",
+      "aliases": [
+        "waiter walk",
+        "overhead walk",
+        "bottoms-up carry"
+      ],
+      "primaryMuscles": [
+        "core",
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "side_delts",
+        "upper_back",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "carry",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 2,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 40,
+      "restSeconds": 90,
+      "setup": "Press one or two dumbbells overhead with the elbows locked and biceps by the ears, then walk. Ribs stay down so the low back does not arch. Reps are seconds.",
+      "cues": [
+        "Elbows locked, wrists stacked over the shoulders",
+        "Ribs down, do not lean back",
+        "Lower the weight the moment the arms start to drift forward"
+      ],
+      "substitutions": [
+        "kettlebell-front-rack-carry",
+        "dumbbell-farmers-carry",
+        "turkish-get-up",
+        "dumbbell-suitcase-carry"
+      ]
+    },
+    {
+      "slug": "dumbbell-overhead-triceps-extension",
+      "name": "Dumbbell Overhead Triceps Extension",
+      "aliases": [
+        "seated overhead extension",
+        "two hand dumbbell extension",
+        "french press"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Seated with back support, hold one dumbbell overhead with both hands. Lower it behind the head until the triceps are stretched, keeping the elbows from flaring wide.",
+      "cues": [
+        "Elbows point forward, not out",
+        "Lower until you feel a real stretch",
+        "Ribs down, do not arch to press it up"
+      ],
+      "substitutions": [
+        "cable-overhead-triceps-extension",
+        "ez-bar-skull-crusher",
+        "cable-triceps-pushdown"
+      ]
+    },
+    {
+      "slug": "dumbbell-pullover",
+      "name": "Dumbbell Pullover",
+      "aliases": [
+        "db pullover",
+        "cross-bench pullover",
+        "lat pullover"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "triceps",
+        "core"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Lie along or across a flat bench holding one dumbbell over the chest with both hands. Lower it behind the head with soft elbows until the lats stretch, then pull it back.",
+      "cues": [
+        "Ribs stay down as the arms travel overhead",
+        "Stop lowering where the stretch is strong, not painful",
+        "Pull with the lats, keeping the elbow angle fixed"
+      ],
+      "substitutions": [
+        "straight-arm-pulldown",
+        "lat-pulldown",
+        "single-arm-lat-pulldown",
+        "cable-seated-row"
+      ]
+    },
+    {
+      "slug": "dumbbell-rear-delt-fly",
+      "name": "Dumbbell Rear-Delt Fly",
+      "aliases": [
+        "bent-over lateral raise",
+        "reverse fly",
+        "rear delt raise"
+      ],
+      "primaryMuscles": [
+        "rear_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Hinge until the torso is near parallel, or lie chest-down on an incline bench. With a soft elbow bend, raise the dumbbells out to the sides to shoulder height.",
+      "cues": [
+        "Lead with the elbows, not the hands",
+        "Stop when the arms reach torso level",
+        "Keep the load light enough to move without a swing"
+      ],
+      "substitutions": [
+        "reverse-pec-deck",
+        "cable-rear-delt-fly",
+        "face-pull",
+        "band-pull-apart"
+      ]
+    },
+    {
+      "slug": "dumbbell-reverse-lunge",
+      "name": "Dumbbell Reverse Lunge",
+      "aliases": [
+        "reverse lunge",
+        "step-back lunge"
+      ],
+      "primaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "lunge",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Stand tall with dumbbells at the sides. Step one leg back and lower until the rear knee taps just above the floor, then pull yourself up with the front leg.",
+      "cues": [
+        "Front shin close to vertical",
+        "Push the floor away with the front heel",
+        "Control the step back, do not fall into it"
+      ],
+      "substitutions": [
+        "dumbbell-walking-lunge",
+        "dumbbell-split-squat",
+        "bulgarian-split-squat",
+        "dumbbell-step-up"
+      ]
+    },
+    {
+      "slug": "dumbbell-reverse-wrist-curl",
+      "name": "Dumbbell Reverse Wrist Curl",
+      "aliases": [
+        "wrist extension",
+        "reverse wrist curl",
+        "forearm extensor curl"
+      ],
+      "primaryMuscles": [
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 15,
+      "repHigh": 25,
+      "restSeconds": 60,
+      "setup": "Rest the forearms on a bench or thighs with palms facing down and wrists past the edge. Lift the backs of the hands toward the ceiling and lower slowly.",
+      "cues": [
+        "Very light load, the extensors are small",
+        "Forearms stay planted the whole set",
+        "Full range: drop the hands, then lift as high as they go"
+      ],
+      "substitutions": [
+        "barbell-wrist-curl",
+        "ez-bar-reverse-curl",
+        "hammer-curl",
+        "dumbbell-farmers-carry"
+      ]
+    },
+    {
+      "slug": "dumbbell-romanian-deadlift",
+      "name": "Dumbbell Romanian Deadlift",
+      "aliases": [
+        "dumbbell RDL",
+        "DB romanian deadlift"
+      ],
+      "primaryMuscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "lower_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 5,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Dumbbells in front of the thighs, knees slightly bent. Hinge the hips back and slide the weights down the legs until you feel a hard hamstring stretch, then stand tall.",
+      "cues": [
+        "Long spine from head to hips",
+        "Weights stay close to the legs",
+        "Squeeze the glutes to finish, no layback"
+      ],
+      "substitutions": [
+        "barbell-romanian-deadlift",
+        "single-leg-dumbbell-romanian-deadlift",
+        "cable-pull-through",
+        "seated-leg-curl"
+      ]
+    },
+    {
+      "slug": "dumbbell-shrug",
+      "name": "Dumbbell Shrug",
+      "aliases": [
+        "DB shrug",
+        "standing dumbbell shrug"
+      ],
+      "primaryMuscles": [
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Hold a dumbbell in each hand at your sides and shrug straight up. The dumbbells clear the hips, so you get a bit more range than a bar at the bottom.",
+      "cues": [
+        "Let the shoulders drop fully between reps",
+        "Shrug toward the ears, not backward",
+        "Keep the neck relaxed and the chin level"
+      ],
+      "substitutions": [
+        "barbell-shrug",
+        "dumbbell-farmers-carry",
+        "cable-seated-row",
+        "face-pull"
+      ]
+    },
+    {
+      "slug": "dumbbell-side-bend",
+      "name": "Dumbbell Side Bend",
+      "aliases": [
+        "side bend",
+        "oblique side bend"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "lower_back",
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 60,
+      "setup": "Hold one dumbbell at your side, free hand behind the head. Bend sideways toward the weight until the obliques lengthen, then pull straight back up. Reps per side.",
+      "cues": [
+        "Bend straight sideways, no rotation or leaning forward",
+        "Full stretch at the bottom",
+        "One dumbbell only, two cancels the load out"
+      ],
+      "substitutions": [
+        "side-plank",
+        "dumbbell-suitcase-carry",
+        "cable-woodchopper",
+        "russian-twist"
+      ]
+    },
+    {
+      "slug": "dumbbell-split-squat",
+      "name": "Dumbbell Split Squat",
+      "aliases": [
+        "static lunge",
+        "stationary split squat"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "lunge",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Both feet on the floor in a long stride, torso upright, dumbbells at the sides. Lower straight down until the rear knee nearly touches, then drive up through the front leg.",
+      "cues": [
+        "Move up and down, not forward and back",
+        "Front heel stays flat",
+        "Keep the rear leg honest, it is only for balance"
+      ],
+      "substitutions": [
+        "bulgarian-split-squat",
+        "dumbbell-reverse-lunge",
+        "dumbbell-walking-lunge",
+        "leg-press"
+      ]
+    },
+    {
+      "slug": "dumbbell-standing-calf-raise",
+      "name": "Dumbbell Standing Calf Raise",
+      "aliases": [
+        "db calf raise",
+        "standing calf raise with dumbbells",
+        "two-leg dumbbell calf raise"
+      ],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Balls of both feet on a step or plate, a dumbbell in one hand and the free hand braced for balance. Let the heels sink into a full stretch, then rise as high as the ankles allow.",
+      "cues": [
+        "Full drop at the bottom, no bouncing",
+        "Pause a second at the top",
+        "Balance with a fingertip, not by leaning"
+      ],
+      "substitutions": [
+        "standing-calf-raise",
+        "single-leg-dumbbell-calf-raise",
+        "seated-calf-raise",
+        "leg-press-calf-raise"
+      ]
+    },
+    {
+      "slug": "dumbbell-step-up",
+      "name": "Dumbbell Step-Up",
+      "aliases": [
+        "step up",
+        "box step-up"
+      ],
+      "primaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "lunge",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Box at roughly knee height, dumbbells at the sides. Place the whole working foot on the box, stand up without pushing off the floor, then lower under control.",
+      "cues": [
+        "No bounce off the trailing foot",
+        "Drive through the heel of the top leg",
+        "Lower slowly, do not drop back down"
+      ],
+      "substitutions": [
+        "dumbbell-reverse-lunge",
+        "bulgarian-split-squat",
+        "dumbbell-split-squat",
+        "dumbbell-walking-lunge"
+      ]
+    },
+    {
+      "slug": "dumbbell-suitcase-carry",
+      "name": "Dumbbell Suitcase Carry",
+      "aliases": [
+        "suitcase carry",
+        "one-arm farmers walk",
+        "offset carry"
+      ],
+      "primaryMuscles": [
+        "core",
+        "forearms"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "carry",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 2,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 40,
+      "restSeconds": 90,
+      "setup": "Hold one heavy dumbbell at your side and walk without letting the trunk tip toward it. The free hand stays off the hip. Reps are seconds per side.",
+      "cues": [
+        "Stay square, resist the side bend",
+        "Both shoulders at the same height",
+        "Equal time and load on each side"
+      ],
+      "substitutions": [
+        "dumbbell-farmers-carry",
+        "side-plank",
+        "cable-pallof-press",
+        "kettlebell-front-rack-carry"
+      ]
+    },
+    {
+      "slug": "dumbbell-triceps-kickback",
+      "name": "Dumbbell Triceps Kickback",
+      "aliases": [
+        "triceps kickback",
+        "db kickback"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Hinge forward with one hand braced on a bench, upper arm parallel to the torso. Extend the elbow until the arm is straight, pause, then return to 90 degrees.",
+      "cues": [
+        "Upper arm stays still and parallel to the floor",
+        "Squeeze at full extension",
+        "Light load, this one is all about the lockout"
+      ],
+      "substitutions": [
+        "cable-triceps-pushdown",
+        "band-triceps-pushdown",
+        "dumbbell-overhead-triceps-extension"
+      ]
+    },
+    {
+      "slug": "dumbbell-walking-lunge",
+      "name": "Dumbbell Walking Lunge",
+      "aliases": [
+        "walking lunge",
+        "traveling lunge"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "lunge",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Dumbbells at the sides, step forward into a long stride and lower until the trailing knee is just off the floor. Push through the lead foot and step directly into the next rep.",
+      "cues": [
+        "Long steps for glutes, short steps for quads",
+        "Torso tall, no crashing the back knee",
+        "Count reps per leg, not total steps"
+      ],
+      "substitutions": [
+        "dumbbell-reverse-lunge",
+        "bulgarian-split-squat",
+        "dumbbell-split-squat",
+        "dumbbell-step-up"
+      ]
+    },
+    {
+      "slug": "ez-bar-curl",
+      "name": "EZ-Bar Curl",
+      "aliases": [
+        "cambered bar curl",
+        "ez curl",
+        "w-bar curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "ez_bar",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Take the inner angled grips on an EZ bar so the wrists sit slightly rotated. Curl with the elbows fixed at the sides and lower to a full stretch.",
+      "cues": [
+        "Angled grip should ease wrist strain, not shorten range",
+        "Elbows stay under the shoulders",
+        "Control the lowering for a full two seconds"
+      ],
+      "substitutions": [
+        "barbell-curl",
+        "dumbbell-curl",
+        "ez-bar-preacher-curl",
+        "cable-curl"
+      ]
+    },
+    {
+      "slug": "ez-bar-preacher-curl",
+      "name": "EZ-Bar Preacher Curl",
+      "aliases": [
+        "preacher curl",
+        "scott curl",
+        "bench curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "ez_bar",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Set the preacher pad so the armpits rest at the top edge. Curl an EZ bar from near-full extension, keeping the triceps flat on the pad the whole set.",
+      "cues": [
+        "Do not bounce out of the stretched bottom position",
+        "Triceps stay glued to the pad",
+        "Stop just short of vertical so tension stays on"
+      ],
+      "substitutions": [
+        "spider-curl",
+        "ez-bar-curl",
+        "cable-curl",
+        "barbell-curl"
+      ]
+    },
+    {
+      "slug": "ez-bar-reverse-curl",
+      "name": "EZ-Bar Reverse Curl",
+      "aliases": [
+        "reverse curl",
+        "pronated curl",
+        "overhand curl"
+      ],
+      "primaryMuscles": [
+        "forearms",
+        "biceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "ez_bar",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Take an overhand grip on an EZ or straight bar with elbows at the sides. Curl up keeping the wrists straight and the knuckles pointing at the ceiling.",
+      "cues": [
+        "Wrists stay neutral, not curled under",
+        "Expect to use much less weight than a supinated curl",
+        "Elbows fixed, no leaning back"
+      ],
+      "substitutions": [
+        "hammer-curl",
+        "cable-rope-hammer-curl",
+        "barbell-wrist-curl",
+        "ez-bar-curl"
+      ]
+    },
+    {
+      "slug": "ez-bar-skull-crusher",
+      "name": "EZ-Bar Skull Crusher",
+      "aliases": [
+        "skull crusher",
+        "lying triceps extension",
+        "nose breaker"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "ez_bar",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Lying on a flat bench, EZ bar over the shoulders. Lower it to just behind the top of the head, letting the elbows drift back slightly, then extend without locking hard.",
+      "cues": [
+        "Behind the head, not to the forehead",
+        "Upper arms angled back so the long head stays loaded",
+        "Elbows stay the same width the whole set"
+      ],
+      "substitutions": [
+        "cable-overhead-triceps-extension",
+        "dumbbell-overhead-triceps-extension",
+        "cable-triceps-pushdown",
+        "jm-press"
+      ]
+    },
+    {
+      "slug": "front-squat",
+      "name": "Front Squat",
+      "aliases": [
+        "barbell front squat",
+        "clean-grip squat"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core",
+        "upper_back"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 4,
+      "fatigueCost": 4,
+      "stretchEmphasis": true,
+      "repLow": 3,
+      "repHigh": 8,
+      "restSeconds": 180,
+      "setup": "Bar rests on the front delts in a clean rack or cross-arm grip with elbows high. Squat straight down with an upright torso and let the knees travel forward.",
+      "cues": [
+        "Elbows up through the whole rep",
+        "Stay tall, sink between the hips",
+        "Drive the elbows first out of the bottom"
+      ],
+      "substitutions": [
+        "high-bar-back-squat",
+        "goblet-squat",
+        "hack-squat",
+        "belt-squat"
+      ]
+    },
+    {
+      "slug": "glute-bridge",
+      "name": "Glute Bridge",
+      "aliases": [
+        "floor bridge",
+        "bodyweight glute bridge"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Lie on your back with knees bent and heels close to the hips. Press through the heels and lift the hips until the torso and thighs form a straight line, then lower without resting.",
+      "cues": [
+        "Ribs down, do not arch to get higher",
+        "Two-second squeeze at the top",
+        "Add a dumbbell across the hips once it is easy"
+      ],
+      "substitutions": [
+        "barbell-hip-thrust",
+        "machine-hip-thrust",
+        "back-extension",
+        "cable-pull-through"
+      ]
+    },
+    {
+      "slug": "glute-ham-raise",
+      "name": "Glute-Ham Raise",
+      "aliases": [
+        "GHR",
+        "glute ham developer raise"
+      ],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "calves",
+        "lower_back"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 120,
+      "setup": "Feet locked in the GHD with knees just behind the pad. Lower the torso until the body is horizontal, then pull yourself back up by bending the knees and squeezing the hamstrings.",
+      "cues": [
+        "Body stays in one line, no hip folding",
+        "Push the toes into the plate",
+        "Lower slowly if the concentric is not there yet"
+      ],
+      "substitutions": [
+        "nordic-ham-curl",
+        "lying-leg-curl",
+        "back-extension",
+        "seated-leg-curl"
+      ]
+    },
+    {
+      "slug": "goblet-squat",
+      "name": "Goblet Squat",
+      "aliases": [
+        "dumbbell goblet squat",
+        "kettlebell goblet squat"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Hold one dumbbell vertically against the chest with both hands under the top head. Squat deep with an upright torso, elbows tracking inside the knees.",
+      "cues": [
+        "Keep the weight glued to your sternum",
+        "Sit down between your feet",
+        "Pause a beat at the bottom"
+      ],
+      "substitutions": [
+        "front-squat",
+        "belt-squat",
+        "leg-press",
+        "dumbbell-split-squat"
+      ]
+    },
+    {
+      "slug": "hammer-curl",
+      "name": "Hammer Curl",
+      "aliases": [
+        "neutral-grip curl",
+        "dumbbell hammer curl"
+      ],
+      "primaryMuscles": [
+        "biceps",
+        "forearms"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Hold dumbbells with palms facing each other and keep that neutral grip the whole rep. Curl to shoulder height with the elbows fixed at the sides.",
+      "cues": [
+        "Thumbs stay up throughout",
+        "Elbows pinned, no shoulder swing",
+        "This one trains brachialis and forearm, so keep it strict"
+      ],
+      "substitutions": [
+        "cable-rope-hammer-curl",
+        "dumbbell-curl",
+        "ez-bar-reverse-curl",
+        "ez-bar-curl"
+      ]
+    },
+    {
+      "slug": "hanging-knee-raise",
+      "name": "Hanging Knee Raise",
+      "aliases": [
+        "hanging knee tuck",
+        "bent-knee hanging raise"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Hang with shoulders packed and knees together. Draw the knees up past the hips by rolling the pelvis, then lower without letting the body swing.",
+      "cues": [
+        "Pelvis rolls up at the top",
+        "No kip, no swing",
+        "Pause a beat at the bottom to reset"
+      ],
+      "substitutions": [
+        "hanging-leg-raise",
+        "captains-chair-knee-raise",
+        "reverse-crunch",
+        "l-sit"
+      ]
+    },
+    {
+      "slug": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "aliases": [
+        "straight-leg hanging raise",
+        "toes to bar"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "forearms",
+        "lats"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Hang from a bar with the shoulders pulled down. Raise straight legs to at least hip height while curling the pelvis toward the ribs, then lower under control.",
+      "cues": [
+        "Curl the pelvis up, do not just lift the legs",
+        "Kill the swing before the first rep",
+        "Lower slower than you raise"
+      ],
+      "substitutions": [
+        "hanging-knee-raise",
+        "captains-chair-knee-raise",
+        "ab-wheel-rollout",
+        "reverse-crunch"
+      ]
+    },
+    {
+      "slug": "high-bar-back-squat",
+      "name": "High-Bar Back Squat",
+      "aliases": [
+        "back squat",
+        "olympic squat",
+        "high bar squat"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 5,
+      "hypertrophyRating": 4,
+      "fatigueCost": 4,
+      "stretchEmphasis": true,
+      "repLow": 4,
+      "repHigh": 8,
+      "restSeconds": 210,
+      "setup": "Bar on the upper traps, hands just outside the shoulders, feet about shoulder width with toes turned out slightly. Brace, sit between the hips, and squat to at least parallel with a vertical torso.",
+      "cues": [
+        "Spread the floor with your feet",
+        "Chest stays tall out of the hole",
+        "Knees track over the middle toes"
+      ],
+      "substitutions": [
+        "low-bar-back-squat",
+        "front-squat",
+        "hack-squat",
+        "smith-machine-squat"
+      ]
+    },
+    {
+      "slug": "hollow-hold",
+      "name": "Hollow Hold",
+      "aliases": [
+        "hollow body hold",
+        "dish hold"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 40,
+      "restSeconds": 60,
+      "setup": "Lie on your back, press the low back into the floor, then lift the shoulder blades and legs until the body forms a shallow dish. Reps are seconds; bend the knees to regress.",
+      "cues": [
+        "Low back stays flat the whole hold",
+        "Lower the legs only as far as the back allows",
+        "Long, quiet breaths"
+      ],
+      "substitutions": [
+        "l-sit",
+        "plank",
+        "dead-bug",
+        "hanging-leg-raise"
+      ]
+    },
+    {
+      "slug": "incline-barbell-bench-press",
+      "name": "Incline Barbell Bench Press",
+      "aliases": [
+        "incline bench press",
+        "incline barbell press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 4,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Set the bench to 30-45 degrees. Touch just below the collarbone with vertical forearms and press straight up without letting the shoulder blades slide forward off the pad.",
+      "cues": [
+        "Keep the ribs down, do not arch into a flat press",
+        "Elbows about 45 degrees from the torso",
+        "Drive the bar up and slightly back"
+      ],
+      "substitutions": [
+        "incline-dumbbell-press",
+        "incline-machine-chest-press",
+        "barbell-bench-press"
+      ]
+    },
+    {
+      "slug": "incline-dumbbell-curl",
+      "name": "Incline Dumbbell Curl",
+      "aliases": [
+        "incline curl",
+        "seated incline curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 5,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Sit back on a bench set to about 45 to 60 degrees and let the arms hang behind the torso. Curl from that stretched position without moving the upper arm forward.",
+      "cues": [
+        "Let the arms hang fully behind you between reps",
+        "Shoulders stay back against the pad",
+        "Lower slowly, the stretch is the whole point"
+      ],
+      "substitutions": [
+        "bayesian-cable-curl",
+        "dumbbell-curl",
+        "ez-bar-curl",
+        "cable-curl"
+      ]
+    },
+    {
+      "slug": "incline-dumbbell-fly",
+      "name": "Incline Dumbbell Fly",
+      "aliases": [
+        "incline fly",
+        "incline db fly"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Bench at 30 degrees, dumbbells over the upper chest, soft fixed elbows. Open until the upper chest is stretched, then arc the weights back together.",
+      "cues": [
+        "Shoulder blades set before the first rep",
+        "Think arc, not press",
+        "Lighter than you think, the bottom is the work"
+      ],
+      "substitutions": [
+        "dumbbell-fly",
+        "low-to-high-cable-fly",
+        "cable-fly"
+      ]
+    },
+    {
+      "slug": "incline-dumbbell-press",
+      "name": "Incline Dumbbell Press",
+      "aliases": [
+        "incline db press",
+        "incline dumbbell bench press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 5,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Bench at 30-45 degrees. Lower the dumbbells to chest level with the elbows tracking under the wrists, taking the stretch as deep as the shoulders allow without pain.",
+      "cues": [
+        "Own the bottom position for a beat",
+        "Keep the ribs down and the low back on the pad",
+        "Press up, not back over the face"
+      ],
+      "substitutions": [
+        "incline-barbell-bench-press",
+        "incline-machine-chest-press",
+        "dumbbell-bench-press"
+      ]
+    },
+    {
+      "slug": "incline-machine-chest-press",
+      "name": "Incline Machine Chest Press",
+      "aliases": [
+        "machine incline press",
+        "hammer strength incline press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Set the seat so the handles line up with the upper chest, not the throat. Press on an upward angle and stop just short of lockout to keep tension on the pecs.",
+      "cues": [
+        "Handles at upper chest height",
+        "Blades stay pinned",
+        "Stop an inch short of lockout"
+      ],
+      "substitutions": [
+        "incline-dumbbell-press",
+        "incline-barbell-bench-press",
+        "machine-chest-press"
+      ]
+    },
+    {
+      "slug": "inverted-row",
+      "name": "Inverted Row",
+      "aliases": [
+        "bodyweight row",
+        "australian pull-up",
+        "horizontal pull-up",
+        "TRX row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "core",
+        "rear_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Set a bar in a rack at hip to chest height, hang underneath with heels on the floor, and pull the chest to the bar keeping a straight line from head to heels.",
+      "cues": [
+        "Squeeze the glutes so the hips do not sag",
+        "Chest touches the bar, then straighten the arms fully",
+        "Lower the bar or elevate the feet to change difficulty"
+      ],
+      "substitutions": [
+        "cable-seated-row",
+        "band-seated-row",
+        "chest-supported-dumbbell-row",
+        "dumbbell-row"
+      ]
+    },
+    {
+      "slug": "jm-press",
+      "name": "JM Press",
+      "aliases": [
+        "jm bench press",
+        "hybrid skull crusher press"
+      ],
+      "primaryMuscles": [
+        "triceps"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 150,
+      "setup": "Close-grip setup on a flat bench. Lower the bar toward the upper chest and throat with the elbows travelling forward, stopping short, then press back to lockout.",
+      "cues": [
+        "Half skull crusher, half close-grip press",
+        "Elbows travel forward as the bar comes down",
+        "Start light, the groove takes practice"
+      ],
+      "substitutions": [
+        "close-grip-bench-press",
+        "ez-bar-skull-crusher",
+        "cable-triceps-pushdown"
+      ]
+    },
+    {
+      "slug": "kettlebell-front-rack-carry",
+      "name": "Kettlebell Front Rack Carry",
+      "aliases": [
+        "rack carry",
+        "goblet carry",
+        "front loaded carry"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "front_delts",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "carry",
+      "equipment": "kettlebell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 2,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 30,
+      "repHigh": 60,
+      "restSeconds": 90,
+      "setup": "Clean one or two kettlebells to the front rack, elbows tight to the ribs and wrists straight, then walk tall. A single bell at the chest works as a goblet carry. Reps are seconds.",
+      "cues": [
+        "Elbows down, ribs down",
+        "Breathe against the load, do not hold your breath",
+        "Stop when the upper back starts to round"
+      ],
+      "substitutions": [
+        "dumbbell-farmers-carry",
+        "dumbbell-overhead-carry",
+        "dumbbell-suitcase-carry",
+        "trap-bar-farmers-walk"
+      ]
+    },
+    {
+      "slug": "kettlebell-swing",
+      "name": "Kettlebell Swing",
+      "aliases": [
+        "russian kettlebell swing",
+        "two-hand swing"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "kettlebell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 2,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Bell a foot in front of you, hike it back between the legs with a flat back, then snap the hips forward to float it to chest height. Arms stay relaxed the whole time.",
+      "cues": [
+        "Hips snap, arms just steer",
+        "Bell floats, you do not lift it",
+        "Stand tall and hard at the top"
+      ],
+      "substitutions": [
+        "cable-pull-through",
+        "dumbbell-romanian-deadlift",
+        "barbell-hip-thrust",
+        "trap-bar-deadlift"
+      ]
+    },
+    {
+      "slug": "l-sit",
+      "name": "L-Sit",
+      "aliases": [
+        "parallette l-sit",
+        "dip bar l-sit"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads",
+        "triceps",
+        "lats"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 25,
+      "restSeconds": 90,
+      "setup": "Support on parallettes or dip bars with the arms locked and shoulders pushed down. Lift the legs to horizontal and hold. Reps are seconds; tuck the knees until the straight-leg hold is possible.",
+      "cues": [
+        "Push the bars down to depress the shoulders",
+        "Tuck the pelvis, then lift",
+        "Stop the set the moment the hips drop"
+      ],
+      "substitutions": [
+        "hollow-hold",
+        "hanging-leg-raise",
+        "hanging-knee-raise",
+        "ab-wheel-rollout"
+      ]
+    },
+    {
+      "slug": "landmine-press",
+      "name": "Landmine Press",
+      "aliases": [
+        "single arm landmine press",
+        "half kneeling landmine press"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "chest",
+        "triceps",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "barbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Wedge one end of a barbell in a landmine or corner. Hold the far end at the shoulder, standing or half kneeling, and press up and forward along the bar's arc.",
+      "cues": [
+        "Press along the bar's arc, not straight up",
+        "Ribs down, no leaning back",
+        "Finish with the arm fully extended in front of the face"
+      ],
+      "substitutions": [
+        "seated-dumbbell-shoulder-press",
+        "machine-shoulder-press",
+        "barbell-overhead-press"
+      ]
+    },
+    {
+      "slug": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "aliases": [
+        "pulldown",
+        "wide-grip pulldown",
+        "cable pulldown"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Pin the thigh pad snug, grip slightly wider than shoulders, and lean back about 15 degrees. Pull the bar to the upper chest and let the shoulders rise fully at the top.",
+      "cues": [
+        "Let the shoulder blades travel up at the top for a real stretch",
+        "Pull to the collarbone with elbows down",
+        "Keep the torso angle fixed rather than rowing back"
+      ],
+      "substitutions": [
+        "pull-up",
+        "neutral-grip-lat-pulldown",
+        "assisted-pull-up-machine",
+        "single-arm-lat-pulldown"
+      ]
+    },
+    {
+      "slug": "leg-extension",
+      "name": "Leg Extension",
+      "aliases": [
+        "knee extension",
+        "quad extension"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Knee joint at the machine pivot, pad on the lower shins, back against the seat. Extend to straight without slamming the joint, then lower to a deep knee bend under control.",
+      "cues": [
+        "Pause a beat at the top",
+        "Sit back, do not lift off the seat",
+        "Slow negative into a deep stretch"
+      ],
+      "substitutions": [
+        "hack-squat",
+        "sissy-squat",
+        "leg-press",
+        "smith-machine-squat"
+      ]
+    },
+    {
+      "slug": "leg-press",
+      "name": "Leg Press",
+      "aliases": [
+        "45-degree leg press",
+        "sled press"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 150,
+      "setup": "Feet mid-platform at hip width, hips and lower back flat against the seat. Lower until the knees approach the chest without the pelvis tucking, then press back.",
+      "cues": [
+        "Stop the descent before your low back rounds",
+        "Knees out, in line with the feet",
+        "Leave a soft bend at the top"
+      ],
+      "substitutions": [
+        "hack-squat",
+        "smith-machine-squat",
+        "belt-squat",
+        "high-bar-back-squat"
+      ]
+    },
+    {
+      "slug": "leg-press-calf-raise",
+      "name": "Leg-Press Calf Raise",
+      "aliases": [
+        "calf press",
+        "sled calf raise"
+      ],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Balls of the feet low on the leg press platform with the heels hanging off, legs nearly straight. Push the platform with the toes through the full range and control the stretch back.",
+      "cues": [
+        "Keep the safeties engaged for the whole set",
+        "Legs straight but knees unlocked",
+        "Stretch fully, then press to a hard top"
+      ],
+      "substitutions": [
+        "standing-calf-raise",
+        "seated-calf-raise",
+        "single-leg-dumbbell-calf-raise",
+        "leg-press"
+      ]
+    },
+    {
+      "slug": "low-bar-back-squat",
+      "name": "Low-Bar Back Squat",
+      "aliases": [
+        "powerlifting squat",
+        "low bar squat"
+      ],
+      "primaryMuscles": [
+        "glutes",
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back",
+        "upper_back"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 5,
+      "hypertrophyRating": 3,
+      "fatigueCost": 5,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 240,
+      "setup": "Bar sits on the rear delts across the spine of the scapula. Wider stance, more forward torso lean, hips break first. Depth to parallel with the hips driving back and up.",
+      "cues": [
+        "Lock the bar in place with the upper back",
+        "Hips and chest rise together",
+        "Sit back before you sit down"
+      ],
+      "substitutions": [
+        "high-bar-back-squat",
+        "box-squat",
+        "pause-squat",
+        "belt-squat"
+      ]
+    },
+    {
+      "slug": "low-to-high-cable-fly",
+      "name": "Low-To-High Cable Fly",
+      "aliases": [
+        "incline cable fly",
+        "low cable crossover"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Pulleys at the lowest setting, staggered stance, soft elbows. Sweep the handles up and together to about collarbone height, then lower under control.",
+      "cues": [
+        "Finish at the collarbone, not the chin",
+        "Keep the elbow angle fixed",
+        "Lean forward slightly so the cables track the chest"
+      ],
+      "substitutions": [
+        "cable-fly",
+        "incline-dumbbell-fly",
+        "pec-deck"
+      ]
+    },
+    {
+      "slug": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "aliases": [
+        "prone leg curl",
+        "hamstring curl machine"
+      ],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Lie face down with the knee joint at the machine pivot and the pad on the lower calves. Curl until the hamstrings are fully shortened, then lower under control to a straight leg.",
+      "cues": [
+        "Hips stay down on the pad",
+        "Point the toes to bias the hamstrings",
+        "Three-second negative on every rep"
+      ],
+      "substitutions": [
+        "seated-leg-curl",
+        "nordic-ham-curl",
+        "glute-ham-raise",
+        "barbell-romanian-deadlift"
+      ]
+    },
+    {
+      "slug": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "aliases": [
+        "seated chest press",
+        "hammer strength chest press",
+        "plate loaded chest press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Set the seat so the handles sit at mid chest height. Keep the shoulder blades pinned to the pad and press to just short of lockout, controlling the return.",
+      "cues": [
+        "Chest up, blades back against the pad",
+        "Do not let the shoulders roll forward at the top",
+        "Three seconds down"
+      ],
+      "substitutions": [
+        "dumbbell-bench-press",
+        "barbell-bench-press",
+        "smith-machine-bench-press"
+      ]
+    },
+    {
+      "slug": "machine-crunch",
+      "name": "Machine Crunch",
+      "aliases": [
+        "ab machine",
+        "seated ab crunch machine"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Set the seat so the pivot sits at your waist, not your chest. Crunch by shortening the abs against the pad and control the return to a light stretch.",
+      "cues": [
+        "Pull with the abs, not the arms",
+        "Two-second lower on every rep",
+        "Stop short of slamming the stack"
+      ],
+      "substitutions": [
+        "cable-crunch",
+        "crunch",
+        "decline-sit-up",
+        "ab-wheel-rollout"
+      ]
+    },
+    {
+      "slug": "hack-squat",
+      "name": "Machine Hack Squat",
+      "aliases": [
+        "hack squat machine",
+        "45-degree hack squat"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 5,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Back flat on the pad, feet low and about hip width for quad bias. Descend until the hamstrings cover the calves, then press without locking out hard.",
+      "cues": [
+        "Hips stay pinned to the pad",
+        "Go deep, the stretch is the point",
+        "Push through the whole foot"
+      ],
+      "substitutions": [
+        "leg-press",
+        "smith-machine-squat",
+        "high-bar-back-squat",
+        "belt-squat"
+      ]
+    },
+    {
+      "slug": "machine-hip-abduction",
+      "name": "Machine Hip Abduction",
+      "aliases": [
+        "hip abduction",
+        "abductor machine",
+        "glute machine"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Sit with the pads against the outer thighs. Push the knees apart through full range and return slowly; lean the torso forward slightly to bias the upper glutes.",
+      "cues": [
+        "Slow return, no clanging the stack",
+        "Lean forward for more glute medius",
+        "Keep the feet from pushing off the frame"
+      ],
+      "substitutions": [
+        "band-lateral-walk",
+        "cable-glute-kickback",
+        "machine-hip-thrust",
+        "glute-bridge"
+      ]
+    },
+    {
+      "slug": "machine-hip-thrust",
+      "name": "Machine Hip Thrust",
+      "aliases": [
+        "glute drive machine",
+        "hip thrust machine"
+      ],
+      "primaryMuscles": [
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Sit with the back pad supporting the shoulder blades and the load pad across the hips. Feet flat, drive the hips to full extension and lower until you feel the glutes stretch.",
+      "cues": [
+        "Push through the heels",
+        "Pause a beat at lockout",
+        "Do not arch the low back to finish"
+      ],
+      "substitutions": [
+        "barbell-hip-thrust",
+        "glute-bridge",
+        "cable-glute-kickback",
+        "leg-press"
+      ]
+    },
+    {
+      "slug": "machine-lateral-raise",
+      "name": "Machine Lateral Raise",
+      "aliases": [
+        "lateral raise machine",
+        "seated machine side raise"
+      ],
+      "primaryMuscles": [
+        "side_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Set the seat so the shoulder joint lines up with the machine's pivot. Push the pads out to shoulder height with the arms, not the traps, and lower under control.",
+      "cues": [
+        "Shoulder in line with the pivot",
+        "Press against the pads with the upper arms",
+        "Shrug-free, keep the neck long"
+      ],
+      "substitutions": [
+        "cable-lateral-raise",
+        "dumbbell-lateral-raise",
+        "band-lateral-raise"
+      ]
+    },
+    {
+      "slug": "machine-shoulder-press",
+      "name": "Machine Shoulder Press",
+      "aliases": [
+        "seated machine press",
+        "machine overhead press"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "side_delts",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Set the seat so the handles start at about ear height. Press to just short of lockout and lower until the elbows are a little below shoulder level.",
+      "cues": [
+        "Handles at ear height, not above the head",
+        "Back flat on the pad",
+        "Slow the last third of the descent"
+      ],
+      "substitutions": [
+        "seated-dumbbell-shoulder-press",
+        "barbell-overhead-press",
+        "arnold-press"
+      ]
+    },
+    {
+      "slug": "meadows-row",
+      "name": "Meadows Row",
+      "aliases": [
+        "landmine single-arm row",
+        "one-arm landmine row"
+      ],
+      "primaryMuscles": [
+        "lats",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "barbell",
+      "unilateral": true,
+      "skill": "advanced",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Stand perpendicular to a landmine, brace the free hand on your knee, and grip the sleeve end overhand. Row in an arc from a deep stretch up to the hip.",
+      "cues": [
+        "Let the shoulder drop and reach at the bottom",
+        "Row along the arc the bar wants to travel",
+        "Keep the braced arm supporting the torso, not pushing"
+      ],
+      "substitutions": [
+        "dumbbell-row",
+        "single-arm-cable-row",
+        "t-bar-row",
+        "chest-supported-dumbbell-row"
+      ]
+    },
+    {
+      "slug": "mountain-climber",
+      "name": "Mountain Climber",
+      "aliases": [
+        "running plank",
+        "alternating knee drive"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "quads",
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 1,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 40,
+      "restSeconds": 60,
+      "setup": "From a push-up position, drive the knees toward the chest one at a time while the hips stay level. Reps are seconds. This is conditioning work; it builds little core strength or size.",
+      "cues": [
+        "Hips stay low and level",
+        "Hands under shoulders, arms locked",
+        "Pick a pace you can hold for the whole set"
+      ],
+      "substitutions": [
+        "plank",
+        "hollow-hold",
+        "dumbbell-farmers-carry",
+        "bicycle-crunch"
+      ]
+    },
+    {
+      "slug": "neutral-grip-lat-pulldown",
+      "name": "Neutral-Grip Lat Pulldown",
+      "aliases": [
+        "close-grip pulldown",
+        "v-bar pulldown",
+        "parallel grip pulldown"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Use a V-handle or parallel-grip bar with palms facing each other. Same setup as a standard pulldown: thighs pinned, slight lean, bar to the sternum.",
+      "cues": [
+        "Palms facing keeps the shoulders comfortable",
+        "Drive elbows down toward the hips",
+        "Stretch tall at the top before the next rep"
+      ],
+      "substitutions": [
+        "lat-pulldown",
+        "chin-up",
+        "single-arm-lat-pulldown",
+        "pull-up"
+      ]
+    },
+    {
+      "slug": "nordic-ham-curl",
+      "name": "Nordic Ham Curl",
+      "aliases": [
+        "nordic curl",
+        "russian leg curl"
+      ],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "core"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 3,
+      "repHigh": 8,
+      "restSeconds": 120,
+      "setup": "Kneel on a pad with the ankles anchored. Keep hips extended and lower the torso to the floor as slowly as possible, catching with the hands, then push off lightly and pull back up.",
+      "cues": [
+        "Hips locked in line with the shoulders",
+        "Fight the whole way down",
+        "Use the hands only as much as you need"
+      ],
+      "substitutions": [
+        "glute-ham-raise",
+        "lying-leg-curl",
+        "seated-leg-curl",
+        "barbell-romanian-deadlift"
+      ]
+    },
+    {
+      "slug": "pause-squat",
+      "name": "Pause Squat",
+      "aliases": [
+        "paused back squat",
+        "two-count squat"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "lower_back",
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 4,
+      "fatigueCost": 4,
+      "stretchEmphasis": true,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 210,
+      "setup": "Squat as normal but hold the bottom position for one to three seconds with full tension, then stand. Load is usually 10 to 20 percent below your touch-and-go squat.",
+      "cues": [
+        "Stay braced during the pause",
+        "No sinking or bouncing at the bottom",
+        "Explode the moment the count ends"
+      ],
+      "substitutions": [
+        "high-bar-back-squat",
+        "box-squat",
+        "front-squat",
+        "hack-squat"
+      ]
+    },
+    {
+      "slug": "pec-deck",
+      "name": "Pec Deck",
+      "aliases": [
+        "machine fly",
+        "butterfly machine",
+        "pec fly machine"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "front_delts"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Set the seat so the handles sit at chest height and the arms start behind the torso in a mild stretch. Bring the pads together, pause, and return slowly.",
+      "cues": [
+        "Back flat on the pad the whole set",
+        "Pause one second in the shortened position",
+        "Let the arms travel back until you feel the chest, then stop"
+      ],
+      "substitutions": [
+        "cable-fly",
+        "dumbbell-fly",
+        "machine-chest-press"
+      ]
+    },
+    {
+      "slug": "pendlay-row",
+      "name": "Pendlay Row",
+      "aliases": [
+        "dead-stop barbell row",
+        "floor row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "lower_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 4,
+      "hypertrophyRating": 3,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 180,
+      "setup": "Torso parallel to the floor, bar resting on the ground each rep. Pull explosively to the lower chest, then return the bar to a full dead stop and reset.",
+      "cues": [
+        "Torso stays parallel the whole set",
+        "Explode up, control down, reset on the floor",
+        "Reset your brace before every rep"
+      ],
+      "substitutions": [
+        "barbell-row",
+        "t-bar-row",
+        "barbell-seal-row",
+        "dumbbell-row"
+      ]
+    },
+    {
+      "slug": "pike-push-up",
+      "name": "Pike Push-Up",
+      "aliases": [
+        "pike press",
+        "elevated pike push up"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "side_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 2,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Hips high in an inverted V, hands shoulder width, feet on the floor or a box. Lower the crown of the head toward the floor between the hands, then press back up.",
+      "cues": [
+        "Hips stay stacked over the shoulders",
+        "Head goes in front of the hands, not behind",
+        "Elevate the feet to make it harder"
+      ],
+      "substitutions": [
+        "seated-dumbbell-shoulder-press",
+        "machine-shoulder-press",
+        "barbell-overhead-press"
+      ]
+    },
+    {
+      "slug": "plank",
+      "name": "Plank",
+      "aliases": [
+        "front plank",
+        "forearm plank",
+        "prone bridge"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "glutes",
+        "quads"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 45,
+      "restSeconds": 60,
+      "setup": "Forearms under shoulders, feet hip width. Squeeze glutes and tuck the pelvis so the low back flattens. Reps here are seconds of hold; stop the set when the hips start to sag.",
+      "cues": [
+        "Ribs down, pelvis tucked",
+        "Push the floor away with the forearms",
+        "Breathe shallow and steady, do not hold your breath"
+      ],
+      "substitutions": [
+        "weighted-plank",
+        "dead-bug",
+        "ab-wheel-rollout",
+        "hollow-hold"
+      ]
+    },
+    {
+      "slug": "pull-up",
+      "name": "Pull-Up",
+      "aliases": [
+        "pullup",
+        "overhand pull-up",
+        "pronated pull-up",
+        "wide-grip pull-up"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 150,
+      "setup": "Hang from a bar with an overhand grip just outside shoulder width. Start from a full hang with shoulders active, not collapsed, and pull until your chin clears the bar.",
+      "cues": [
+        "Pull your elbows down toward your back pockets",
+        "Chest to the bar, not chin over the bar",
+        "Control the descent to a full hang every rep"
+      ],
+      "substitutions": [
+        "chin-up",
+        "lat-pulldown",
+        "band-assisted-pull-up",
+        "neutral-grip-lat-pulldown"
+      ]
+    },
+    {
+      "slug": "push-press",
+      "name": "Push Press",
+      "aliases": [
+        "barbell push press"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "quads",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 4,
+      "hypertrophyRating": 2,
+      "fatigueCost": 4,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 180,
+      "setup": "From a front rack, dip a few inches with vertical shins, drive the legs hard, and press the bar overhead as it leaves the shoulders. Reset the rack position between reps.",
+      "cues": [
+        "Short dip, fast drive",
+        "Torso stays vertical through the dip",
+        "Finish the press, do not let the legs do the lockout"
+      ],
+      "substitutions": [
+        "barbell-overhead-press",
+        "seated-dumbbell-shoulder-press",
+        "machine-shoulder-press"
+      ]
+    },
+    {
+      "slug": "push-up",
+      "name": "Push-Up",
+      "aliases": [
+        "press-up",
+        "floor push up"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 20,
+      "restSeconds": 90,
+      "setup": "Hands slightly wider than the shoulders, body in one line from ear to ankle. Lower the chest to just above the floor with the elbows at roughly 45 degrees, then press away.",
+      "cues": [
+        "Squeeze the glutes to lock the ribcage down",
+        "Push the floor away at the top",
+        "Elbows back at 45 degrees, not flared to 90"
+      ],
+      "substitutions": [
+        "dumbbell-bench-press",
+        "machine-chest-press",
+        "weighted-push-up"
+      ]
+    },
+    {
+      "slug": "rack-pull",
+      "name": "Rack Pull",
+      "aliases": [
+        "block pull",
+        "partial deadlift"
+      ],
+      "primaryMuscles": [
+        "lower_back",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "hamstrings",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 2,
+      "fatigueCost": 4,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 210,
+      "setup": "Set pins or blocks so the bar starts just below or at the knee. Take a deadlift stance, brace hard, and pull to a tall lockout without hyperextending.",
+      "cues": [
+        "Lats tight, bar against the legs",
+        "Hips do not shoot up first",
+        "Lower under control, do not bounce the pins"
+      ],
+      "substitutions": [
+        "conventional-deadlift",
+        "barbell-romanian-deadlift",
+        "trap-bar-deadlift",
+        "barbell-good-morning"
+      ]
+    },
+    {
+      "slug": "reverse-crunch",
+      "name": "Reverse Crunch",
+      "aliases": [
+        "pelvic curl",
+        "lying knee-up"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "quads"
+      ],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 60,
+      "setup": "Lie on your back, knees bent to ninety, hands flat or holding a bench. Curl the pelvis off the floor toward the ribs, then lower one vertebra at a time.",
+      "cues": [
+        "Roll the hips up, do not swing the legs",
+        "Two-count lower",
+        "Keep tension by stopping just short of the floor"
+      ],
+      "substitutions": [
+        "hanging-knee-raise",
+        "captains-chair-knee-raise",
+        "crunch",
+        "dead-bug"
+      ]
+    },
+    {
+      "slug": "reverse-hyperextension",
+      "name": "Reverse Hyperextension",
+      "aliases": [
+        "reverse hyper"
+      ],
+      "primaryMuscles": [
+        "glutes",
+        "lower_back"
+      ],
+      "secondaryMuscles": [
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 2,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Lie face down on the pad with hips at the edge and grip the handles. Swing the legs down under control, then raise them to roughly parallel using the glutes.",
+      "cues": [
+        "Control the backswing, no momentum",
+        "Stop at parallel, do not overextend",
+        "Squeeze the glutes at the top for a beat"
+      ],
+      "substitutions": [
+        "back-extension",
+        "glute-bridge",
+        "cable-pull-through",
+        "barbell-hip-thrust"
+      ]
+    },
+    {
+      "slug": "reverse-pec-deck",
+      "name": "Reverse Pec Deck",
+      "aliases": [
+        "machine rear delt fly",
+        "reverse fly machine",
+        "rear delt machine"
+      ],
+      "primaryMuscles": [
+        "rear_delts"
+      ],
+      "secondaryMuscles": [
+        "upper_back"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 12,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Sit facing the pad with the handles set at shoulder height. With near-straight arms, sweep the handles back until they line up with the torso.",
+      "cues": [
+        "Handle height should match shoulder height",
+        "Chest stays on the pad, no rocking",
+        "Control the return rather than letting the stack pull you"
+      ],
+      "substitutions": [
+        "cable-rear-delt-fly",
+        "dumbbell-rear-delt-fly",
+        "face-pull",
+        "band-pull-apart"
+      ]
+    },
+    {
+      "slug": "russian-twist",
+      "name": "Russian Twist",
+      "aliases": [
+        "seated twist",
+        "weighted russian twist"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 1,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 45,
+      "setup": "Sit leaning back around forty-five degrees, feet down or lifted, and rotate the ribcage side to side. Popular but weakly loaded; anti-rotation work is a better use of the same time.",
+      "cues": [
+        "Turn the ribcage, not just the arms",
+        "Slow down, most reps here are momentum",
+        "Keep the chest tall as you rotate"
+      ],
+      "substitutions": [
+        "cable-pallof-press",
+        "cable-woodchopper",
+        "dumbbell-side-bend",
+        "side-plank"
+      ]
+    },
+    {
+      "slug": "cable-seated-row",
+      "name": "Seated Cable Row",
+      "aliases": [
+        "seated row",
+        "cable row",
+        "low row"
+      ],
+      "primaryMuscles": [
+        "upper_back",
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 5,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Sit tall with a slight knee bend and a neutral handle. Let the shoulder blades travel forward at the front, then pull the handle to the navel with the torso upright.",
+      "cues": [
+        "Reach forward at the front without rounding the low back",
+        "Elbows past the ribs, pause, then control back",
+        "Torso stays quiet, no rowing with the hips"
+      ],
+      "substitutions": [
+        "machine-row",
+        "chest-supported-dumbbell-row",
+        "single-arm-cable-row",
+        "dumbbell-row"
+      ]
+    },
+    {
+      "slug": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "aliases": [
+        "soleus raise",
+        "seated calf machine"
+      ],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 75,
+      "setup": "Knees under the pad at about 90 degrees, balls of the feet on the platform. Let the heels sink for a full stretch, then press up and hold the contraction briefly.",
+      "cues": [
+        "Bent knees mean this is the soleus, go higher reps",
+        "Pause at the bottom stretch",
+        "No bouncing off the stretch"
+      ],
+      "substitutions": [
+        "standing-calf-raise",
+        "leg-press-calf-raise",
+        "single-leg-dumbbell-calf-raise",
+        "leg-press"
+      ]
+    },
+    {
+      "slug": "seated-dumbbell-shoulder-press",
+      "name": "Seated Dumbbell Shoulder Press",
+      "aliases": [
+        "seated db press",
+        "dumbbell overhead press",
+        "seated shoulder press"
+      ],
+      "primaryMuscles": [
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "side_delts",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Upright bench, back supported, dumbbells at ear height with the elbows slightly in front of the torso. Press up and slightly in, lower until the elbows pass 90 degrees.",
+      "cues": [
+        "Elbows in front of the body, not flared straight out",
+        "Ribs down against the pad",
+        "Stop just short of clanging at the top"
+      ],
+      "substitutions": [
+        "machine-shoulder-press",
+        "barbell-overhead-press",
+        "arnold-press"
+      ]
+    },
+    {
+      "slug": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "aliases": [
+        "seated hamstring curl"
+      ],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "calves"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 5,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 120,
+      "setup": "Sit with the thigh pad locked down and the knee at the pivot. Curl the heels under the seat, then let the legs straighten fully so the hamstrings load at long length.",
+      "cues": [
+        "Full straightening between reps, no half range",
+        "Sit upright to keep the hips flexed",
+        "Control the return, do not let it snap back"
+      ],
+      "substitutions": [
+        "lying-leg-curl",
+        "barbell-romanian-deadlift",
+        "nordic-ham-curl",
+        "glute-ham-raise"
+      ]
+    },
+    {
+      "slug": "side-plank",
+      "name": "Side Plank",
+      "aliases": [
+        "lateral plank",
+        "side bridge"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "side_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 2,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 45,
+      "restSeconds": 60,
+      "setup": "Lie on one side, elbow under the shoulder, feet stacked or staggered. Lift the hips until shoulder, hip and ankle line up. Reps are seconds per side.",
+      "cues": [
+        "Drive the down-side hip toward the ceiling",
+        "Keep the top shoulder stacked, do not rotate forward",
+        "Match time on both sides"
+      ],
+      "substitutions": [
+        "plank",
+        "dumbbell-suitcase-carry",
+        "cable-pallof-press",
+        "dumbbell-side-bend"
+      ]
+    },
+    {
+      "slug": "single-arm-cable-row",
+      "name": "Single-Arm Cable Row",
+      "aliases": [
+        "one-arm cable row",
+        "half-kneeling cable row",
+        "unilateral seated row"
+      ],
+      "primaryMuscles": [
+        "lats",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Seated or half-kneeling at a low pulley with one handle. Let the working shoulder reach forward at the front, then pull the elbow past the ribs.",
+      "cues": [
+        "Reach and protract at the front of each rep",
+        "Resist the twist rather than rotating into the pull",
+        "Finish with the elbow behind the torso"
+      ],
+      "substitutions": [
+        "cable-seated-row",
+        "dumbbell-row",
+        "machine-row",
+        "single-arm-lat-pulldown"
+      ]
+    },
+    {
+      "slug": "dumbbell-row",
+      "name": "Single-Arm Dumbbell Row",
+      "aliases": [
+        "one-arm dumbbell row",
+        "bench-supported row",
+        "DB row"
+      ],
+      "primaryMuscles": [
+        "lats",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "forearms",
+        "rear_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Brace one hand and knee on a bench with the torso near parallel. Let the dumbbell hang and the shoulder blade reach forward, then row to the hip.",
+      "cues": [
+        "Reach at the bottom, elbow to the hip at the top",
+        "Keep the shoulders roughly level, no torso twist",
+        "Pull with the back, arm follows"
+      ],
+      "substitutions": [
+        "chest-supported-dumbbell-row",
+        "barbell-row",
+        "single-arm-cable-row",
+        "machine-row"
+      ]
+    },
+    {
+      "slug": "single-arm-lat-pulldown",
+      "name": "Single-Arm Lat Pulldown",
+      "aliases": [
+        "one-arm pulldown",
+        "kneeling single-arm pulldown",
+        "unilateral pulldown"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "cable",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Kneel or sit under a high pulley with a single handle. Reach tall at the top, allowing the shoulder to rise, and pull the elbow down to the ribs.",
+      "cues": [
+        "Let the working side reach all the way up",
+        "Finish with the elbow tight to the side",
+        "Keep the torso still rather than twisting to help"
+      ],
+      "substitutions": [
+        "lat-pulldown",
+        "neutral-grip-lat-pulldown",
+        "single-arm-cable-row",
+        "dumbbell-row"
+      ]
+    },
+    {
+      "slug": "single-leg-dumbbell-calf-raise",
+      "name": "Single-Leg Dumbbell Calf Raise",
+      "aliases": [
+        "one-leg calf raise",
+        "dumbbell calf raise"
+      ],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 20,
+      "restSeconds": 60,
+      "setup": "Ball of one foot on a step or plate, dumbbell in the same-side hand, free hand on a wall for balance. Drop the heel below the step, then press up as high as the joint allows.",
+      "cues": [
+        "Balance with a fingertip, not by pulling",
+        "Full drop at the bottom of every rep",
+        "Hold the top for a count"
+      ],
+      "substitutions": [
+        "standing-calf-raise",
+        "leg-press-calf-raise",
+        "seated-calf-raise",
+        "dumbbell-step-up"
+      ]
+    },
+    {
+      "slug": "single-leg-dumbbell-romanian-deadlift",
+      "name": "Single-Leg Dumbbell Romanian Deadlift",
+      "aliases": [
+        "single-leg RDL",
+        "one-leg RDL",
+        "SLDL single leg"
+      ],
+      "primaryMuscles": [
+        "hamstrings",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "lower_back",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "dumbbell",
+      "unilateral": true,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 12,
+      "restSeconds": 90,
+      "setup": "Stand on one leg with a dumbbell in the opposite hand. Hinge forward as the free leg extends behind you, keeping hips square, then return to standing.",
+      "cues": [
+        "Hips stay level, no opening to the side",
+        "Standing knee softly bent",
+        "Reach the back heel to the wall behind you"
+      ],
+      "substitutions": [
+        "dumbbell-romanian-deadlift",
+        "barbell-romanian-deadlift",
+        "cable-pull-through",
+        "back-extension"
+      ]
+    },
+    {
+      "slug": "sissy-squat",
+      "name": "Sissy Squat",
+      "aliases": [
+        "bodyweight sissy squat"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "squat",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Hold a rack or strap for balance, rise onto the balls of the feet, and lean back while driving the knees forward. Hips stay extended in line with the shoulders throughout.",
+      "cues": [
+        "Hips never fold, only the knees bend",
+        "Lower slowly, this is an eccentric lift",
+        "Build range gradually, knees need time"
+      ],
+      "substitutions": [
+        "leg-extension",
+        "hack-squat",
+        "goblet-squat",
+        "front-squat"
+      ]
+    },
+    {
+      "slug": "smith-machine-bench-press",
+      "name": "Smith Machine Bench Press",
+      "aliases": [
+        "smith bench",
+        "smith machine press"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "smith_machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Position the bench so the fixed bar path lands on the mid chest. Set the safety catches at chest height so you can train close to failure without a spotter.",
+      "cues": [
+        "Move the bench, not your shoulders, to fix the bar path",
+        "Set the safeties every session",
+        "Control the eccentric, the machine will not"
+      ],
+      "substitutions": [
+        "barbell-bench-press",
+        "machine-chest-press",
+        "dumbbell-bench-press"
+      ]
+    },
+    {
+      "slug": "smith-machine-squat",
+      "name": "Smith Machine Squat",
+      "aliases": [
+        "smith squat"
+      ],
+      "primaryMuscles": [
+        "quads"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "hamstrings"
+      ],
+      "mechanics": "compound",
+      "pattern": "squat",
+      "equipment": "smith_machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 150,
+      "setup": "Walk the feet slightly forward of the bar so the fixed path stays over your midfoot. Bar on the traps, squat deep, and stop short of resting the weight on the pins.",
+      "cues": [
+        "Feet forward enough that knees stay comfortable",
+        "Full depth every rep",
+        "Do not lean back into the bar"
+      ],
+      "substitutions": [
+        "hack-squat",
+        "high-bar-back-squat",
+        "leg-press",
+        "belt-squat"
+      ]
+    },
+    {
+      "slug": "spider-curl",
+      "name": "Spider Curl",
+      "aliases": [
+        "prone incline curl",
+        "chest-supported curl"
+      ],
+      "primaryMuscles": [
+        "biceps"
+      ],
+      "secondaryMuscles": [
+        "forearms"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "dumbbell",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 75,
+      "setup": "Lie chest-down on an incline bench with the arms hanging straight below the shoulders. Curl up without letting the upper arms swing forward or back.",
+      "cues": [
+        "Arms hang perpendicular to the floor at the start",
+        "Chest stays on the pad, no cheating with the torso",
+        "Peak tension is at the top, so pause there"
+      ],
+      "substitutions": [
+        "ez-bar-preacher-curl",
+        "concentration-curl",
+        "dumbbell-curl",
+        "cable-curl"
+      ]
+    },
+    {
+      "slug": "standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "aliases": [
+        "standing calf raise machine",
+        "gastroc raise"
+      ],
+      "primaryMuscles": [
+        "calves"
+      ],
+      "secondaryMuscles": [],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "machine",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 2,
+      "hypertrophyRating": 4,
+      "fatigueCost": 2,
+      "stretchEmphasis": true,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Balls of the feet on the platform with the heels free, knees straight but not locked. Drop the heels for a full stretch, then press up to the highest point you can hold.",
+      "cues": [
+        "Two seconds down, one second held at the top",
+        "Knees stay straight the whole set",
+        "Full range, no short bouncing reps"
+      ],
+      "substitutions": [
+        "leg-press-calf-raise",
+        "seated-calf-raise",
+        "single-leg-dumbbell-calf-raise",
+        "smith-machine-squat"
+      ]
+    },
+    {
+      "slug": "stiff-leg-deadlift",
+      "name": "Stiff-Leg Deadlift",
+      "aliases": [
+        "SLDL",
+        "straight-leg deadlift"
+      ],
+      "primaryMuscles": [
+        "hamstrings"
+      ],
+      "secondaryMuscles": [
+        "glutes",
+        "lower_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 4,
+      "fatigueCost": 4,
+      "stretchEmphasis": true,
+      "repLow": 6,
+      "repHigh": 10,
+      "restSeconds": 150,
+      "setup": "Start from the floor with nearly straight legs and a flat back, bar over midfoot. Stand by extending the hips, then lower back to the floor with the same near-locked knees.",
+      "cues": [
+        "Knees stay nearly straight, back stays flat",
+        "Hips lead the descent",
+        "Touch and reset rather than bouncing"
+      ],
+      "substitutions": [
+        "barbell-romanian-deadlift",
+        "deficit-deadlift",
+        "barbell-good-morning",
+        "dumbbell-romanian-deadlift"
+      ]
+    },
+    {
+      "slug": "straight-arm-pulldown",
+      "name": "Straight-Arm Pulldown",
+      "aliases": [
+        "straight arm lat pushdown",
+        "cable pullover",
+        "lat pushdown"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "core"
+      ],
+      "mechanics": "isolation",
+      "pattern": "isolation",
+      "equipment": "cable",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 3,
+      "fatigueCost": 1,
+      "stretchEmphasis": true,
+      "repLow": 10,
+      "repHigh": 15,
+      "restSeconds": 90,
+      "setup": "Stand a step back from a high pulley with a straight bar or rope. Hinge slightly, keep a soft fixed elbow angle, and sweep the handle down to the thighs.",
+      "cues": [
+        "Elbow angle stays locked the whole set",
+        "Feel the lats take over as the arms pass the head",
+        "Let the arms travel overhead at the top for the stretch"
+      ],
+      "substitutions": [
+        "dumbbell-pullover",
+        "lat-pulldown",
+        "single-arm-lat-pulldown",
+        "cable-seated-row"
+      ]
+    },
+    {
+      "slug": "sumo-deadlift",
+      "name": "Sumo Deadlift",
+      "aliases": [
+        "wide-stance deadlift"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back",
+        "upper_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 5,
+      "hypertrophyRating": 2,
+      "fatigueCost": 5,
+      "stretchEmphasis": false,
+      "repLow": 3,
+      "repHigh": 6,
+      "restSeconds": 240,
+      "setup": "Wide stance with toes turned out, hands inside the knees, hips closer to the bar than conventional. Drop the hips, spread the knees over the feet, and drive straight up.",
+      "cues": [
+        "Open the hips before you pull",
+        "Push the floor apart with your feet",
+        "Keep the bar dragging up the legs"
+      ],
+      "substitutions": [
+        "conventional-deadlift",
+        "trap-bar-deadlift",
+        "barbell-hip-thrust",
+        "leg-press"
+      ]
+    },
+    {
+      "slug": "superman",
+      "name": "Superman",
+      "aliases": [
+        "superman hold",
+        "prone back extension",
+        "floor back extension"
+      ],
+      "primaryMuscles": [
+        "lower_back"
+      ],
+      "secondaryMuscles": [
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 1,
+      "hypertrophyRating": 1,
+      "fatigueCost": 1,
+      "stretchEmphasis": false,
+      "repLow": 8,
+      "repHigh": 15,
+      "restSeconds": 45,
+      "setup": "Lie face down with arms extended overhead. Lift the arms, chest and legs a few inches off the floor by extending the spine and hips, pause, then lower under control.",
+      "cues": [
+        "Reach long through the fingers and toes",
+        "Lift with the low back and glutes, not by whipping the arms",
+        "Pause a beat at the top of each rep"
+      ],
+      "substitutions": [
+        "back-extension",
+        "bird-dog",
+        "reverse-hyperextension",
+        "glute-bridge"
+      ]
+    },
+    {
+      "slug": "t-bar-row",
+      "name": "T-Bar Row",
+      "aliases": [
+        "landmine row",
+        "corner row",
+        "chest-supported t-bar row"
+      ],
+      "primaryMuscles": [
+        "lats",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "biceps",
+        "rear_delts",
+        "lower_back"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_pull",
+      "equipment": "barbell",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 10,
+      "restSeconds": 150,
+      "setup": "Straddle a landmine or T-bar with a V-handle under the bar. Hinge to about 45 degrees, keep a flat back, and row the handle into the belly.",
+      "cues": [
+        "Hips back, chest proud, spine neutral",
+        "Row into the stomach, not the chest",
+        "Lower under control instead of dropping the plates"
+      ],
+      "substitutions": [
+        "barbell-row",
+        "machine-row",
+        "cable-seated-row",
+        "dumbbell-row"
+      ]
+    },
+    {
+      "slug": "trap-bar-farmers-walk",
+      "name": "Trap Bar Farmer's Walk",
+      "aliases": [
+        "hex bar carry",
+        "trap bar carry"
+      ],
+      "primaryMuscles": [
+        "forearms",
+        "upper_back"
+      ],
+      "secondaryMuscles": [
+        "core",
+        "glutes",
+        "quads"
+      ],
+      "mechanics": "compound",
+      "pattern": "carry",
+      "equipment": "trap_bar",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 3,
+      "hypertrophyRating": 3,
+      "fatigueCost": 4,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 45,
+      "restSeconds": 150,
+      "setup": "Stand inside a loaded trap bar, brace, and stand up as you would for a deadlift. Walk a set distance with the bar quiet at your sides. Reps are seconds of walking.",
+      "cues": [
+        "Brace before the bar leaves the floor",
+        "Keep the bar from swinging by taking short steps",
+        "Set it down under control, do not drop it"
+      ],
+      "substitutions": [
+        "dumbbell-farmers-carry",
+        "dumbbell-suitcase-carry",
+        "kettlebell-front-rack-carry",
+        "dumbbell-overhead-carry"
+      ]
+    },
+    {
+      "slug": "trap-bar-deadlift",
+      "name": "Trap-Bar Deadlift",
+      "aliases": [
+        "hex bar deadlift"
+      ],
+      "primaryMuscles": [
+        "quads",
+        "glutes"
+      ],
+      "secondaryMuscles": [
+        "hamstrings",
+        "lower_back",
+        "upper_back",
+        "forearms"
+      ],
+      "mechanics": "compound",
+      "pattern": "hinge",
+      "equipment": "trap_bar",
+      "unilateral": false,
+      "skill": "beginner",
+      "strengthRating": 5,
+      "hypertrophyRating": 3,
+      "fatigueCost": 4,
+      "stretchEmphasis": false,
+      "repLow": 4,
+      "repHigh": 8,
+      "restSeconds": 210,
+      "setup": "Stand in the center of the bar with feet hip width, grip the neutral handles, hips set between a squat and a hinge. Stand up tall without shrugging or leaning back.",
+      "cues": [
+        "Weight through the whole foot",
+        "Arms are hooks, keep them straight",
+        "Reset the brace between reps"
+      ],
+      "substitutions": [
+        "conventional-deadlift",
+        "sumo-deadlift",
+        "barbell-romanian-deadlift",
+        "leg-press"
+      ]
+    },
+    {
+      "slug": "turkish-get-up",
+      "name": "Turkish Get-Up",
+      "aliases": [
+        "TGU",
+        "get-up",
+        "kettlebell get-up"
+      ],
+      "primaryMuscles": [
+        "core",
+        "front_delts"
+      ],
+      "secondaryMuscles": [
+        "side_delts",
+        "glutes",
+        "quads",
+        "triceps"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "kettlebell",
+      "unilateral": true,
+      "skill": "advanced",
+      "strengthRating": 2,
+      "hypertrophyRating": 1,
+      "fatigueCost": 3,
+      "stretchEmphasis": false,
+      "repLow": 2,
+      "repHigh": 5,
+      "restSeconds": 120,
+      "setup": "From lying, press a kettlebell up and stand through roll-to-elbow, hand, bridge, lunge, then reverse the sequence. Learn the steps with a shoe on the fist before adding load. Reps per side.",
+      "cues": [
+        "Eyes on the bell until you are standing",
+        "Own each position before moving to the next",
+        "Reverse the order exactly on the way down"
+      ],
+      "substitutions": [
+        "dumbbell-overhead-carry",
+        "kettlebell-front-rack-carry",
+        "side-plank",
+        "dumbbell-suitcase-carry"
+      ]
+    },
+    {
+      "slug": "weighted-dip",
+      "name": "Weighted Dip",
+      "aliases": [
+        "loaded dip",
+        "dip with belt"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "advanced",
+      "strengthRating": 3,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 5,
+      "repHigh": 10,
+      "restSeconds": 180,
+      "setup": "Hang plates from a dip belt and step onto the bars rather than jumping. Same forward lean as a bodyweight dip, controlled to parallel, no bouncing at the bottom.",
+      "cues": [
+        "Step up, do not jump into the top",
+        "Add load only when you own 10 clean bodyweight reps",
+        "Control the last inch of the descent"
+      ],
+      "substitutions": [
+        "dip",
+        "close-grip-bench-press",
+        "decline-barbell-bench-press"
+      ]
+    },
+    {
+      "slug": "weighted-plank",
+      "name": "Weighted Plank",
+      "aliases": [
+        "loaded plank",
+        "plate plank"
+      ],
+      "primaryMuscles": [
+        "core"
+      ],
+      "secondaryMuscles": [
+        "front_delts",
+        "glutes"
+      ],
+      "mechanics": "compound",
+      "pattern": "core",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 20,
+      "repHigh": 40,
+      "restSeconds": 90,
+      "setup": "Set a plank, then have a partner place a plate across the upper back between the shoulder blades. Reps are seconds. Add load once you can hold 45 clean seconds unweighted.",
+      "cues": [
+        "Set the brace before the plate lands",
+        "Pelvis tucked, ribs down",
+        "End the set when position breaks, not when time runs out"
+      ],
+      "substitutions": [
+        "plank",
+        "ab-wheel-rollout",
+        "hollow-hold",
+        "cable-crunch"
+      ]
+    },
+    {
+      "slug": "weighted-pull-up",
+      "name": "Weighted Pull-Up",
+      "aliases": [
+        "loaded pull-up",
+        "belt pull-up",
+        "dip belt pull-up"
+      ],
+      "primaryMuscles": [
+        "lats"
+      ],
+      "secondaryMuscles": [
+        "upper_back",
+        "biceps",
+        "forearms",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "vertical_pull",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 4,
+      "hypertrophyRating": 4,
+      "fatigueCost": 3,
+      "stretchEmphasis": true,
+      "repLow": 3,
+      "repHigh": 8,
+      "restSeconds": 180,
+      "setup": "Add load with a dip belt or a dumbbell between the feet once you can do about 10 clean bodyweight reps. Keep the same full-range hang you use unloaded.",
+      "cues": [
+        "Brace the midsection so the load does not swing",
+        "Same range as bodyweight: full hang to chin clear",
+        "Stop the set when bar speed drops, not at failure"
+      ],
+      "substitutions": [
+        "pull-up",
+        "lat-pulldown",
+        "chin-up",
+        "neutral-grip-lat-pulldown"
+      ]
+    },
+    {
+      "slug": "weighted-push-up",
+      "name": "Weighted Push-Up",
+      "aliases": [
+        "plate push up",
+        "vest push up"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "front_delts",
+        "core"
+      ],
+      "mechanics": "compound",
+      "pattern": "horizontal_push",
+      "equipment": "bodyweight",
+      "unilateral": false,
+      "skill": "intermediate",
+      "strengthRating": 2,
+      "hypertrophyRating": 3,
+      "fatigueCost": 2,
+      "stretchEmphasis": false,
+      "repLow": 6,
+      "repHigh": 12,
+      "restSeconds": 120,
+      "setup": "Wear a weight vest or have a partner set a plate across the upper back. Same push-up mechanics, just heavier, so keep the ribs down and the hips from sagging.",
+      "cues": [
+        "Brace before the plate lands",
+        "Full lockout each rep",
+        "Add 5 lb before adding reps past 12"
+      ],
+      "substitutions": [
+        "push-up",
+        "dumbbell-bench-press",
+        "deficit-push-up"
+      ]
+    }
+  ]
+}
